@@ -23,6 +23,12 @@ const ART={
  globe:'<circle cx="32" cy="30" r="16" fill="none" stroke="'+C+'" stroke-width="2.6"/><ellipse cx="32" cy="30" rx="7" ry="16" fill="none" stroke="'+C+'" stroke-width="2"/><path d="M16 30h32M18.5 22h27M18.5 38h27" stroke="'+C+'" stroke-width="2"/><path d="M12 36c1 9 7 15 16 17M52 36c-1 9-7 15-16 17" fill="none" stroke="'+A+'" stroke-width="2.6" stroke-linecap="round"/><path d="M14 42l-4 1M17 47l-4 2M50 42l4 1M47 47l4 2" stroke="'+A+'" stroke-width="2.2" stroke-linecap="round"/>',
  palace:'<path d="M32 12a5 5 0 0 1 5 5H27a5 5 0 0 1 5-5Z" fill="'+A+'"/><path d="M22 28 32 18l10 10Z" fill="'+C+'"/><rect x="22" y="28" width="20" height="18" fill="'+C+'"/><rect x="10" y="32" width="12" height="14" fill="'+C+'"/><rect x="42" y="32" width="12" height="14" fill="'+C+'"/><path d="M26 31v12M30 31v12M34 31v12M38 31v12" stroke="{c}" stroke-width="2"/><path d="M13 36h6M45 36h6M13 41h6M45 41h6" stroke="{c}" stroke-width="2"/><rect x="8" y="46" width="48" height="3" fill="'+C+'"/><circle cx="14" cy="53" r="3" fill="'+A+'"/><circle cx="32" cy="53" r="3" fill="'+A+'"/><circle cx="50" cy="53" r="3" fill="'+A+'"/>',
  lighthouse:'<path d="M36 19 56 12M36 21l20 5" stroke="'+A+'" stroke-width="2.4" stroke-linecap="round" opacity=".8"/><path d="M27 15h10l-5-5Z" fill="'+C+'"/><rect x="27" y="15" width="10" height="7" rx="1" fill="'+A+'"/><path d="M26 49 28.5 22h7L38 49Z" fill="'+C+'"/><path d="M27.6 31h8.8l.5 5h-9.8ZM26.6 41h10.8l.5 5H26.1Z" fill="{c}"/><path d="M6 52c4-3 8-3 12 0s8 3 12 0 8-3 12 0 8 3 12 0" fill="none" stroke="'+C+'" stroke-width="2.6" stroke-linecap="round"/><path d="M12 57c4-2 8-2 12 0s8 2 12 0 8-2 12 0" fill="none" stroke="'+A+'" stroke-width="2.2" stroke-linecap="round"/>',
+ // 8.21: nowe motywy — chrześcijaństwo, judaizm, góry, narty, rower
+ cross:'<path d="M32 9v12M27 14h10" stroke="'+A+'" stroke-width="3" stroke-linecap="round"/><path d="M32 21 18 33v19h28V33Z" fill="'+C+'"/><path d="M28 52V42a4 4 0 0 1 8 0v10Z" fill="{c}"/><circle cx="32" cy="32" r="3.2" fill="{c}"/>',
+ menorah:'<path d="M32 18v32M22 50h20" stroke="'+C+'" stroke-width="3.2" stroke-linecap="round"/><path d="M14 22c0 12 8 16 18 16s18-4 18-16M20 22c0 8 5 11 12 11s12-3 12-11M26 22c0 4 2 6 6 6s6-2 6-6" fill="none" stroke="'+C+'" stroke-width="2.6" stroke-linecap="round"/><g fill="'+A+'"><circle cx="14" cy="17" r="2.6"/><circle cx="20" cy="17" r="2.6"/><circle cx="26" cy="17" r="2.6"/><circle cx="32" cy="13" r="2.6"/><circle cx="38" cy="17" r="2.6"/><circle cx="44" cy="17" r="2.6"/><circle cx="50" cy="17" r="2.6"/></g>',
+ mountain:'<path d="M6 50 24 22l7 10 8-14 19 32Z" fill="'+C+'"/><path d="M24 22l-5 8 5-2 3 4ZM39 18l-5 9 5-3 4 5Z" fill="'+A+'"/><path d="M10 50c8-3 14-2 22 0s16 3 24 0" fill="none" stroke="{c}" stroke-width="2" stroke-dasharray="3 3"/>',
+ ski:'<path d="M10 46 54 26" stroke="'+C+'" stroke-width="3.4" stroke-linecap="round"/><path d="M12 52 56 32" stroke="'+C+'" stroke-width="3.4" stroke-linecap="round"/><circle cx="38" cy="14" r="5" fill="'+A+'"/><path d="M36 20 28 32l8 4 4 8M28 32l-6-4M36 22l8 4" stroke="'+C+'" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
+ bike:'<circle cx="18" cy="42" r="9" fill="none" stroke="'+C+'" stroke-width="3"/><circle cx="46" cy="42" r="9" fill="none" stroke="'+C+'" stroke-width="3"/><path d="M18 42 27 27h13l6 15M27 27l7 15h-16M38 21h6" stroke="'+C+'" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="36" cy="14" r="4" fill="'+A+'"/><path d="M6 56c10-4 20-4 26-2s16 3 26-1" fill="none" stroke="'+A+'" stroke-width="2"/>',
  dino:'<path d="M8 47c0-7 7-11 17-11 6 0 10-2 13-9 2-6 6-11 11-10 3 1 4 4 1 6-3 1-4 4-5 9-2 9-6 14-11 16v6h-4v-6h-6v6h-4v-6c-3 0-5 1-8 3-2 1-4 0-4-4Z" fill="'+C+'"/><path d="M8 47c-3 0-5-2-5-5" fill="none" stroke="'+C+'" stroke-width="2.6" stroke-linecap="round"/><circle cx="49" cy="20" r="1.4" fill="{c}"/><circle cx="24" cy="41" r="2.4" fill="'+A+'"/><circle cx="31" cy="38" r="2" fill="'+A+'"/><circle cx="29" cy="44" r="1.6" fill="'+A+'"/><path d="M4 57h56" stroke="'+A+'" stroke-width="2.4" stroke-linecap="round"/>'
 };
 let seq=0;
@@ -33,14 +39,14 @@ function art(key,color,size){
 }
 
 const T={
- pl:{title:'Odkrywaj',intro:'Wybierz motyw zwiedzania: historia, zamki, legendy, czarownice, II wojna światowa, nauka i więcej. Każdy szlak możesz zapisać jako podróż albo plan dnia.',
+ pl:{title:'Odkrywaj',intro:'Wybierz motyw zwiedzania: historia, chrześcijaństwo i judaizm, zamki, legendy, góry, narty, rowerowe zjazdy, II wojna światowa, nauka i więcej. Każdy szlak możesz zapisać jako podróż albo plan dnia.',history:'Historia',approx:'≈ współrzędne orientacyjne',wiki:'Wikipedia',map:'Mapa',www:'Strona',
   featured:'Polecane szlaki',themes:'Motywy zwiedzania',routes:n=>n+' '+(n===1?'szlak':(n>=2&&n<=4)?'szlaki':'szlaków'),back:'← Wszystkie motywy',backTheme:t=>'← '+t,
   stops:n=>n+' '+(n===1?'przystanek':(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?'przystanki':'przystanków'),km:k=>'ok. '+k+' km',days:d=>d+' '+(d==='1'?'dzień':'dni'),car:'🚗 samochodem',walk:'🚶 pieszo',
   saveTrip:'🧳 Zapisz jako podróż',regionGuide:'🗺️ Przewodnik województwa',saveDay:'🗓️ Utwórz plan dnia',maps:'🧭 Trasa w Google Maps',show:'Pokaż',guide:'Przewodnik',
   savedTrip:n=>'Zapisano podróż „'+n+'” w zakładce Plany.',savedDay:n=>'Utworzono plan dnia „'+n+'” w zakładce Plany.',
   loading:'Wczytywanie szlaków…',error:'Nie udało się wczytać szlaków. Sprawdź połączenie z internetem i spróbuj ponownie.',retry:'Spróbuj ponownie',
   search:'Szukasz konkretnego miasta lub województwa? Użyj wyszukiwarki ⌕ w nagłówku mapy.',kmNote:'Dystans liczony w linii prostej × 1,3 — to szacunek.',onRoute:'Na szlaku'},
- en:{title:'Explore',intro:'Pick a sightseeing theme: history, castles, legends, witches, World War II, science and more. You can save any route as a trip or a day plan.',
+ en:{title:'Explore',intro:'Pick a sightseeing theme: history, Christian and Jewish heritage, castles, legends, mountains, skiing, downhill biking, World War II, science and more. You can save any route as a trip or a day plan.',history:'History',approx:'≈ approximate coordinates',wiki:'Wikipedia',map:'Map',www:'Website',
   featured:'Featured routes',themes:'Sightseeing themes',routes:n=>n+' '+(n===1?'route':'routes'),back:'← All themes',backTheme:t=>'← '+t,
   stops:n=>n+' '+(n===1?'stop':'stops'),km:k=>'about '+k+' km',days:d=>d+' '+(d==='1'?'day':'days'),car:'🚗 by car',walk:'🚶 on foot',
   saveTrip:'🧳 Save as a trip',regionGuide:'🗺️ Province guide',saveDay:'🗓️ Create a day plan',maps:'🧭 Route in Google Maps',show:'Show',guide:'Guide',
@@ -55,9 +61,13 @@ function load(){
  return loading;
 }
 const item=ref=>{const [t,id]=ref.split(':');return {t,id}};
+// 8.21: własne punkty szlaków (data.pois) — nazwa, opis, współrzędne i strona; w planach zapisywane jako {t:'pt',…}
+function poiOf(id,l){const p=data&&data.pois&&data.pois[id];if(!p)return null;const x=p[l]||p.pl;return{name:x.name,sub:p.town,icon:p.icon||'📍',lat:p.lat,lon:p.lon,minutes:90,desc:x.desc,www:p.www,approx:p.approx,poi:p}}
+function resolveStop(it,ctx){return it.t==='poi'?poiOf(it.id,ctx.lang):ctx.A.resolve(it)}
+function planItem(it,ctx){if(it.t!=='poi')return it;const p=data.pois[it.id];return{t:'pt',id:it.id,name:{pl:p.pl.name,en:p.en.name},sub:p.town,icon:p.icon,lat:p.lat,lon:p.lon}}
 const kmBetween=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b.lat-a.lat)*r,dn=(b.lon-a.lon)*r,q=Math.sin(dl/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(q))};
 function routeInfo(r,ctx){
- const pts=r.stops.map(s=>({s,it:item(s.ref),r:ctx.A.resolve(item(s.ref))})).filter(o=>o.r);
+ const pts=r.stops.map(s=>({s,it:item(s.ref),r:resolveStop(item(s.ref),ctx)})).filter(o=>o.r);
  let km=0;for(let i=1;i<pts.length;i++)km+=kmBetween(pts[i-1].r,pts[i].r)*1.3;
  return {pts,km:Math.round(km/10)*10};
 }
@@ -88,7 +98,8 @@ function renderTheme(p,ctx,th){
  const l=ctx.lang,t=T[l];
  p.innerHTML=ctx.head(L(th,l).name)+'<button type="button" class="ex-back" data-ex-home>'+esc(t.back)+'</button>'+
   '<div class="ex-hero" style="--ex:'+esc(th.color)+'">'+art(th.art,th.color,84)+'<div><b>'+esc(L(th,l).tagline)+'</b><p>'+esc(L(th,l).desc)+'</p></div></div>'+
-  '<div class="ex-list">'+data.routes.filter(r=>r.theme===th.id).map(r=>routeCard(r,ctx,false)).join('')+'</div>';
+  '<div class="ex-list">'+data.routes.filter(r=>r.theme===th.id).map(r=>routeCard(r,ctx,false)).join('')+'</div>'+
+  (L(th,l).history?'<details class="ex-history" open><summary>'+esc(t.history)+'</summary>'+L(th,l).history.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>':'');
 }
 function renderRoute(p,ctx,r){
  const l=ctx.lang,t=T[l],th=theme(r.theme),info=routeInfo(r,ctx),R=L(r,l);
@@ -98,8 +109,8 @@ function renderRoute(p,ctx,r){
   '<div class="ex-hero" style="--ex:'+esc(th.color)+'">'+art(r.art||th.art,th.color,84)+'<div><small class="ex-kicker">'+esc(L(th,l).name)+'</small><b>'+esc(t.stops(info.pts.length)+(info.km?' · '+t.km(info.km):'')+' · '+t.days(r.days)+' · '+(r.mode==='walking'?t.walk:t.car))+'</b></div></div>'+
   '<p class="ex-intro">'+esc(R.intro)+'</p>'+
   '<div class="ex-actions"><button type="button" class="city-action" data-ex-save="trip">'+esc(t.saveTrip)+'</button><button type="button" class="ghost-action" data-ex-save="day">'+esc(t.saveDay)+'</button>'+(maps?'<a class="ghost-action" href="'+maps+'" target="_blank" rel="noopener">'+esc(t.maps)+'</a>':'')+(r.region?'<a class="ghost-action" href="./region.html?region='+encodeURIComponent(r.region)+'&lang='+l+'">'+esc(t.regionGuide)+'</a>':'')+'</div>'+
-  '<ol class="ex-stops">'+info.pts.map((o,i)=>{const note=o.s[l]||o.s.pl||'';const href=o.it.t==='city'&&o.it.id==='warsaw'?'./index.html?lang='+l:o.r.href?o.r.href+(o.r.href.includes('?')?'&':'?')+'lang='+l:'';
-   return '<li class="plan-item ex-stop"><span class="ex-num" style="--ex:'+esc(th.color)+'">'+(i+1)+'</span><span class="pi-icon" aria-hidden="true">'+o.r.icon+'</span><span class="pi-text"><b>'+esc(o.r.name)+'</b><small>'+esc(o.r.sub||'')+'</small>'+(note?'<small class="ex-stop-note">'+esc(note)+'</small>':'')+'</span><span class="pi-actions"><button type="button" data-show-item=\''+esc(JSON.stringify(o.it))+'\'>'+esc(t.show)+'</button>'+(href?'<a href="'+esc(href)+'">'+esc(t.guide)+'</a>':'')+'</span></li>'}).join('')+'</ol>'+
+  '<ol class="ex-stops">'+info.pts.map((o,i)=>{const note=o.s[l]||o.s.pl||o.r.desc||'';const showIt=o.it.t==='poi'?planItem(o.it,ctx):o.it;const links=o.it.t==='poi'?'<span class="ex-links">'+(o.r.www?'<a href="'+esc(o.r.www)+'" target="_blank" rel="noopener">'+esc(t.www)+'</a>':'')+'<a href="https://www.google.com/maps/search/?api=1&query='+o.r.lat.toFixed(5)+','+o.r.lon.toFixed(5)+'" target="_blank" rel="noopener">'+esc(t.map)+'</a><a href="https://'+l+'.wikipedia.org/w/index.php?search='+encodeURIComponent(o.r.name)+'" target="_blank" rel="noopener">'+esc(t.wiki)+'</a></span>'+(o.r.approx?'<small class="ex-approx">'+esc(t.approx)+'</small>':''):'';const href=o.it.t==='city'&&o.it.id==='warsaw'?'./index.html?lang='+l:o.r.href?o.r.href+(o.r.href.includes('?')?'&':'?')+'lang='+l:'';
+   return '<li class="plan-item ex-stop"><span class="ex-num" style="--ex:'+esc(th.color)+'">'+(i+1)+'</span><span class="pi-icon" aria-hidden="true">'+o.r.icon+'</span><span class="pi-text"><b>'+esc(o.r.name)+'</b><small>'+esc(o.r.sub||'')+'</small>'+(note?'<small class="ex-stop-note">'+esc(note)+'</small>':'')+links+'</span><span class="pi-actions"><button type="button" data-show-item=\''+esc(JSON.stringify(showIt))+'\'>'+esc(t.show)+'</button>'+(href?'<a href="'+esc(href)+'">'+esc(t.guide)+'</a>':'')+'</span></li>'}).join('')+'</ol>'+
   '<p class="muted small">'+esc(t.kmNote+' '+((data.note||{})[l]||''))+'</p>';
 }
 // Zdarzenia w panelu Atlasu (atlas-plans.js przekazuje ctx przy render)
@@ -111,7 +122,7 @@ document.addEventListener('click',e=>{
  if((b=q('[data-ex-theme]'))){view={kind:'theme',id:b.dataset.exTheme};render(lastCtx.panel,lastCtx);lastCtx.panel.scrollTop=0;return}
  if((b=q('[data-ex-route]'))){view={kind:'route',id:b.dataset.exRoute};render(lastCtx.panel,lastCtx);lastCtx.panel.scrollTop=0;return}
  if((b=q('[data-ex-save]'))&&view.kind==='route'){const r=data.routes.find(x=>x.id===view.id),l=lastCtx.lang,t=T[l];if(!r)return;
-  const items=routeInfo(r,lastCtx).pts.map(o=>o.it),name=L(r,l).name.split(' — ')[0];
+  const items=routeInfo(r,lastCtx).pts.map(o=>planItem(o.it,lastCtx)),name=L(r,l).name.split(' — ')[0];
   const pl=lastCtx.addPlan(b.dataset.exSave,name,items,r.mode);if(pl)lastCtx.toast(b.dataset.exSave==='trip'?t.savedTrip(pl.name):t.savedDay(pl.name));return}
 });
 window.IWH_EXPLORE={load,art,

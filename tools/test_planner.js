@@ -71,6 +71,14 @@ if(process.argv.includes('--browser'))(async()=>{
  await pg.fill('[data-add-search="'+id+'"]','Krak');await pg.waitForSelector('[data-add-to="'+id+'"]');await pg.locator('[data-add-to="'+id+'"]').first().click();
  const tr=await pg.evaluate(()=>JSON.parse(localStorage.getItem('iwh_trips')));ck(tr.length===tripsBefore+1&&tr[0].items.length===1,'Nowy plan podróży: dodanie miejsca z wyszukiwarki');
  await pg.goto('http://localhost:'+port+'/planer.html?city='+encodeURIComponent('Olsztyn'));await pg.waitForSelector('#plWheel');ck(true,'Planer: Olsztyn z karty miasta');
+ // 8.21: nowe motywy Odkrywaj — punkty własne, historia, zapis do planu
+ await pg.goto('http://localhost:'+port+'/atlas.html?lang=pl&tab=explore');await pg.waitForSelector('[data-ex-theme="judaizm"]');
+ ck(await pg.locator('[data-ex-theme="chrzescijanstwo"],[data-ex-theme="judaizm"],[data-ex-theme="gory"],[data-ex-theme="narty"],[data-ex-theme="rower"]').count()===5,'Odkrywaj: 5 nowych motywów');
+ await pg.click('[data-ex-theme="judaizm"]');await pg.waitForSelector('.ex-history');ck((await pg.locator('.ex-history p').count())>=3,'Odkrywaj: historia motywu');
+ await pg.click('[data-ex-route="jud-krakow"]');await pg.waitForSelector('.ex-stop');ck(await pg.locator('.ex-stop').count()===6&&await pg.locator('.ex-links a').count()>=12,'Odkrywaj: szlak z punktami i linkami');
+ const tb=(await pg.evaluate(()=>JSON.parse(localStorage.getItem('iwh_trips')||'[]'))).length;await pg.click('[data-ex-save="trip"]');
+ const st=await pg.evaluate(()=>JSON.parse(localStorage.getItem('iwh_trips'))[0]);ck(st.items.length===6&&st.items.every(i=>i.t==='pt'&&i.lat&&i.lon),'Odkrywaj: zapis punktów szlaku do planu');
+ await pg.goto('http://localhost:'+port+'/atlas.html?lang=pl&tab=plans');await pg.waitForSelector('.plan-item');ck((await pg.textContent('#tabPanel')).includes('Stara Synagoga'),'Plany: punkty szlaku wyświetlają się w planie');
  ck(!errs.length,'brak błędów JS: '+errs.join(' | '));
  await br.close();srv.close();console.log('przeglądarka: '+b+' sprawdzeń OK');
 })().catch(e=>{console.error(e);process.exit(1)});

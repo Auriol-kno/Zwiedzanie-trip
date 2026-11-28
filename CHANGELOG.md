@@ -1,5 +1,12 @@
 # CHANGELOG — I Was Here / Places & Memories
 
+## 8.21.0 — Odkrywaj: chrześcijaństwo, judaizm, góry, narty i rowerowe zjazdy (2026-11-28)
+
+- **5 nowych motywów w Odkrywaj, 21 szlaków, 121 obiektów** (90 nowych punktów + 31 miejsc z bazy): **Śladami chrześcijaństwa** (6 szlaków, 39 obiektów: Szlak Piastowski, sanktuaria, sakralny Kraków, UNESCO — Kościoły Pokoju, drewniane kościoły i cerkwie, gotyk Pomorza i Warmii, prawosławie), **Śladami judaizmu** (5 szlaków, 33 obiekty: Kazimierz i Podgórze, żydowska Warszawa, sztetle i synagogi wschodu, Łódź–Wrocław–Góra Kalwaria, miejsca pamięci Zagłady), **Górskie szlaki** (5 szlaków, 28 obiektów: Tatry, Karkonosze i Sudety, Beskidy–Gorce–Pieniny, Bieszczady, Góry Świętokrzyskie), **Trasy narciarskie** (3 szlaki, 13 ośrodków) i **Rowerowe zjazdy** (2 szlaki, 8 bike parków i sieci singletracków).
+- Każdy motyw ma sekcję **Historia** (PL/EN), każdy nowy punkt — opis PL/EN, linki: strona oficjalna (gdy pewna), Mapa (Google Maps), Wikipedia (wyszukiwanie), oznaczenie „≈ współrzędne orientacyjne” (punkty bez weryfikacji OSM — sandbox bez dostępu do Nominatim). Informacje bezpieczeństwa: numer ratunkowy w górach 985 / +48 601 100 300, zasady TPN dla Orlej Perci, szacunek w miejscach pamięci.
+- Nowy typ przystanku `poi:` w `data/szlaki.json` (słownik `pois`), w planach zapisywany jako `{t:'pt', name, lat, lon}` — Atlas go wyświetla i pokazuje na mapie; eksport Excel podaje nazwę. `sync_database.py` sprawdza punkty (PL/EN, współrzędne w Polsce, linki https). Nowe ikony motywów: krzyż, menora, góry, narty, rower.
+- Testy: `test_planner.js --browser` (5 motywów, historia, punkty z linkami, zapis do planu, widok w Planach), `test_contrast.js` (+2 ekrany Odkrywaj). Cache `i-was-here-v8-21-0-20261128`, `APP_VERSION` 8.21.0.
+
 ## 8.20.0 — „Zaplanuj za mnie” w miastach i działający „Nowy plan podróży” (2026-11-24)
 
 - **„✨ Zaplanuj za mnie — dzień po dniu”** także: w karcie miasta i miejscowości w Atlasie, w przewodniku regionu (sekcja Plan dnia, dla wybranej lub największej miejscowości) i w przewodniku Warszawy (hero). Link otwiera planer z wybranym miastem (`planer.html?city=…`); nieznane miasto wpisuje się w wyszukiwarkę planera.

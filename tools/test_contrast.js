@@ -48,6 +48,8 @@ const SCREENS=[
  ['Atlas: miasto','atlas.html',async p=>{await p.locator('.city-strip button,.city-strip [role=listitem]').first().click()}],
  ['Atlas: Odkrywaj','atlas.html?tab=explore'],
  ['Atlas: Odkrywaj — motyw','atlas.html?tab=explore',async p=>{await p.locator('[data-theme],[data-open-theme],.ex-theme,.theme-card').first().click()}],
+ ['Atlas: Odkrywaj — judaizm','atlas.html?tab=explore',async p=>{await p.click('[data-ex-theme="judaizm"]')}],
+ ['Atlas: Odkrywaj — szlak górski','atlas.html?tab=explore&route=gor-tatry'],
  ['Atlas: Plany (podróże)','atlas.html?tab=plans'],
  ['Atlas: Plany (dzień)','atlas.html?tab=plans',async p=>{await p.locator('[data-plan-view="day"],[data-view="day"]').first().click().catch(()=>{})}],
  ['Atlas: Pieczątki','atlas.html?tab=passport'],

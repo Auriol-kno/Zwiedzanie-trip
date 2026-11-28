@@ -152,3 +152,7 @@ Jeśli nowe polecenie przeczy temu plikowi, wygrywa nowsze polecenie właścicie
 - **Każdy napis musi być czytelny:** kontrast co najmniej 4,5 : 1 (duży tekst 3 : 1) z rzeczywistym tłem, sprawdzany automatycznie przez `tools/test_contrast.js`. Żółty tekst tylko na ciemnym tle.
 - **Domyślny język: polski.** Domyślne warstwy mapy: tylko „Miejscowości i atrakcje”; granice województw, nazwy województw, relief terenu i ilustracje miast wyłączone; styl mapy „Atlas”.
 
+## 20. Nowe motywy Odkrywaj (8.21.0, prośba właściciela 2026-11-28)
+- W Odkrywaj: „Śladami chrześcijaństwa”, „Śladami judaizmu” (historia, najważniejsze punkty i opisy), „Górskie szlaki” (mapy, linki, obiekty), „Trasy narciarskie”, „Rowerowe zjazdy”.
+- Punkty spoza bazy miejsc mają krótkie opisy PL/EN i linki (strona, mapa, Wikipedia); współrzędne bez weryfikacji OSM są oznaczone jako orientacyjne. Miejsca pamięci Zagłady opisujemy jako miejsca pamięci, nie atrakcje.
+

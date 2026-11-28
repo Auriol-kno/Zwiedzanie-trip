@@ -8,7 +8,7 @@
  * Bez zewnętrznych bibliotek: własny zapis/odczyt ZIP (deflate przez DecompressionStream) i XML arkusza. */
 (function(){
 'use strict';
-const FORMAT='iwh-backup',FORMAT_VERSION=1,APP_VERSION='8.20.0';
+const FORMAT='iwh-backup',FORMAT_VERSION=1,APP_VERSION='8.21.0';
 const read=(k,f)=>{try{const v=JSON.parse(localStorage.getItem(k)||'null');return v==null?f:v}catch(e){return f}};
 const write=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -299,7 +299,7 @@ async function buildXLSX(opts){
  const mapPlanned=[];
  for(let i=0;i<planCap;i++){
   const r=FIRST+i,row=planRows[i],c=row&&row.it?byKey.get(itemKey(row.it)):null;
-  const label=c?c.label:(row&&row.it&&row.it.t==='waw'&&row.it.name?row.it.name:'');
+  const label=c?c.label:(row&&row.it&&row.it.t==='waw'&&row.it.name?row.it.name:row&&row.it&&row.it.t==='pt'&&row.it.name?(typeof row.it.name==='object'?(row.it.name[l]||row.it.name.pl):row.it.name):''); // 8.21: punkty szlaków Odkrywaj
   plans.rows.push([
    {v:row?row.plan.name:'',s:S.input},
    {v:row?(row.kind==='trip'?t.kTrip:t.kDay):'',s:S.input},
