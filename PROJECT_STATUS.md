@@ -1,5 +1,9 @@
 # PROJECT_STATUS — I Was Here / Places & Memories
 
+## 8.21.0 — Nowe motywy Odkrywaj (2026-11-28)
+- Chrześcijaństwo, judaizm, góry, narty, rowerowe zjazdy: 21 szlaków, 121 obiektów (90 nowych punktów `pois` w `data/szlaki.json`). Szczegóły w CHANGELOG.md.
+- **Do zrobienia:** weryfikacja współrzędnych nowych punktów przez OSM (`verify_coordinates.py` wymaga dostępu do Nominatim), rozbudowa o kolejne obiekty (np. pełna Korona Gór Polski, więcej sztetli).
+
 ## 8.20.0 — „Zaplanuj za mnie” w miastach, „Nowy plan” z dodawaniem miejsc (2026-11-24)
 - Szczegóły w CHANGELOG.md. Planer: 27 miast.
 

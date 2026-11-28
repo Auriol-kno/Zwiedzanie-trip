@@ -128,6 +128,12 @@ routes_db = load("szlaki.json")
 theme_ids = {t["id"] for t in routes_db["themes"]}
 assert len(theme_ids) == len(routes_db["themes"]) >= 10, "Motywy szlaków"
 assert all(t["pl"]["name"] and t["en"]["name"] and t["pl"]["desc"] and t["en"]["desc"] for t in routes_db["themes"])
+# 8.21: własne punkty szlaków (synagogi, szczyty, stoki…) — nazwa i opis PL/EN, współrzędne w Polsce
+pois = routes_db.get("pois", {})
+for pid, p in pois.items():
+    assert p["pl"]["name"] and p["en"]["name"] and p["pl"]["desc"] and p["en"]["desc"], "Brak PL/EN punktu: " + pid
+    assert 49.0 <= p["lat"] <= 54.9 and 14.1 <= p["lon"] <= 24.2, "Punkt poza Polską: " + pid
+    assert not p.get("www") or p["www"].startswith("https://"), "Link punktu musi być https: " + pid
 route_ids = [r["id"] for r in routes_db["routes"]]
 assert len(route_ids) == len(set(route_ids)), "Powtórzone ID szlaku"
 city_ids = {"warsaw", "krakow", "gdansk", "wroclaw", "poznan", "lodz", "szczecin", "lublin", "bialystok", "rzeszow", "olsztyn", "torun", "katowice", "kielce"}
@@ -138,7 +144,7 @@ for r in routes_db["routes"]:
     assert r.get("region") is None or r["region"] in region_ids, "Nieznane województwo szlaku: " + r["id"]
     for st in r["stops"]:
         kind, ref = st["ref"].split(":", 1)
-        assert (kind == "place" and ref in place_ids) or (kind == "city" and ref in city_ids), "Nieznany przystanek " + st["ref"] + " w " + r["id"]
+        assert (kind == "place" and ref in place_ids) or (kind == "city" and ref in city_ids) or (kind == "poi" and ref in pois), "Nieznany przystanek " + st["ref"] + " w " + r["id"]
         assert ("pl" in st) == ("en" in st), "Notatka przystanku tylko w jednym języku: " + r["id"]
 assert hist_total == len([p for p in region_places if not p.get("dwarf")]), f"Każde redakcyjne miejsce regionalne musi mieć historię ≥10 zdań: {hist_total}/{len(region_places)}"
 print(f"OK: {hist_total} rozszerzonych historii (≥10 zdań PL i EN), {len(theme_ids)} motywów, {len(route_ids)} szlaków tematycznych.")

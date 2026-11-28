@@ -1,6 +1,6 @@
 {
- "version": "8.6",
- "updated": "2026-11-08",
+ "version": "8.21.0",
+ "updated": "2026-11-28",
  "note": {
   "pl": "Szlaki tematyczne to redakcyjne propozycje zwiedzania. Kolejność przystanków jest geograficzna, a dystans i czas są szacunkowe. Legendy opisujemy jako legendy, nie jako fakty.",
   "en": "Themed routes are editorial sightseeing suggestions. Stops are in geographical order, and distances and times are estimates. Legends are presented as legends, not as facts."
@@ -229,6 +229,131 @@
     "name": "Dinosaurs and family adventures",
     "tagline": "Jurassic parks, gingerbread, toys",
     "desc": "Dinosaurs, prehistoric settlements, gingerbread and museums where children can try everything."
+   }
+  },
+  {
+   "id": "chrzescijanstwo",
+   "art": "cross",
+   "color": "#8C5A3A",
+   "pl": {
+    "name": "Śladami chrześcijaństwa",
+    "tagline": "Od chrztu Mieszka po sanktuaria i UNESCO",
+    "desc": "Historia chrześcijaństwa w Polsce i jego najważniejsze miejsca: Szlak Piastowski, sanktuaria pielgrzymkowe, sakralny Kraków, drewniane kościoły i cerkwie UNESCO, gotyk Pomorza i Warmii oraz dziedzictwo prawosławia.",
+    "history": [
+     "W 966 roku książę Mieszko I przyjął chrzest — data ta uznawana jest za początek państwa polskiego. W 968 roku powstało biskupstwo w Poznaniu, a podczas zjazdu gnieźnieńskiego w roku 1000 utworzono arcybiskupstwo w Gnieźnie z biskupstwami w Krakowie, Wrocławiu i Kołobrzegu. Patronem nowego Kościoła został św. Wojciech, zabity w 997 roku w Prusach.",
+     "W średniowieczu kraj pokryła sieć klasztorów — benedyktyni (Tyniec), cystersi, a później franciszkanie i dominikanie — i romańskich, a potem gotyckich świątyń. W XVI wieku Rzeczpospolita słynęła z tolerancji: konfederacja warszawska z 1573 roku gwarantowała pokój między wyznaniami, obok katolików żyli luteranie, kalwini i prawosławni, a unia brzeska (1596) dała początek Kościołowi greckokatolickiemu.",
+     "Kontrreformacja i barok przyniosły sanktuaria i kalwarie, w tym Kalwarię Zebrzydowską (1602). Obrona Jasnej Góry w 1655 roku stała się symbolem narodowym. W czasie rozbiorów Kościół był dla wielu Polaków oparciem tożsamości, a na Śląsku protestanci budowali po wojnie trzydziestoletniej Kościoły Pokoju.",
+     "W XX wieku wyjątkowe znaczenie miał wybór Karola Wojtyły na papieża (1978) i jego pielgrzymki do ojczyzny. Dziś miejsca chrześcijańskie — od Gniezna po bieszczadzkie cerkwie — to także jedne z najcenniejszych zabytków kraju, kilka z nich na liście UNESCO."
+    ]
+   },
+   "en": {
+    "name": "Christian heritage",
+    "tagline": "From Mieszko’s baptism to shrines and UNESCO sites",
+    "desc": "The history of Christianity in Poland and its key places: the Piast Route, pilgrimage shrines, sacred Kraków, UNESCO wooden churches and tserkvas, the Gothic of Pomerania and Warmia, and the Orthodox heritage.",
+    "history": [
+     "In 966 Duke Mieszko I was baptised — the date is considered the beginning of the Polish state. A bishopric was founded in Poznań in 968, and at the Congress of Gniezno in 1000 an archbishopric was created in Gniezno with bishoprics in Kraków, Wrocław and Kołobrzeg. The patron of the new Church was St Adalbert, killed in Prussia in 997.",
+     "In the Middle Ages the country was covered by a network of monasteries — Benedictines (Tyniec), Cistercians, later Franciscans and Dominicans — and Romanesque and then Gothic churches. In the 16th century the Commonwealth was known for tolerance: the Warsaw Confederation of 1573 guaranteed peace between faiths, Catholics lived alongside Lutherans, Calvinists and Orthodox Christians, and the Union of Brest (1596) created the Greek Catholic Church.",
+     "The Counter-Reformation and the Baroque brought shrines and calvaries, including Kalwaria Zebrzydowska (1602). The defence of Jasna Góra in 1655 became a national symbol. During the Partitions the Church was a mainstay of identity for many Poles, while in Silesia Protestants built the Churches of Peace after the Thirty Years’ War.",
+     "In the 20th century the election of Karol Wojtyła as pope (1978) and his pilgrimages home were of exceptional importance. Today Christian sites — from Gniezno to the tserkvas of the Bieszczady — are also among the country’s most valuable monuments, several of them on the UNESCO list."
+    ]
+   }
+  },
+  {
+   "id": "judaizm",
+   "art": "menorah",
+   "color": "#3F5C7A",
+   "pl": {
+    "name": "Śladami judaizmu",
+    "tagline": "Tysiąc lat historii Żydów polskich",
+    "desc": "Synagogi, cmentarze, dzielnice i miejsca pamięci: Kazimierz i Podgórze, żydowska Warszawa, sztetle i synagogi wschodu, Łódź i Wrocław oraz miejsca pamięci Zagłady. Na cmentarzach żydowskich mężczyźni zakrywają głowę; w miejscach pamięci obowiązuje szczególny szacunek.",
+    "history": [
+     "Żydzi przybywali na ziemie polskie co najmniej od X–XI wieku; w XII wieku żydowscy mincerze bili monety z napisami hebrajskimi. W 1264 roku książę Bolesław Pobożny wydał statut kaliski gwarantujący Żydom ochronę, a Kazimierz Wielki potwierdził przywileje dla całego królestwa.",
+     "W XVI–XVIII wieku Rzeczpospolita była największym skupiskiem Żydów na świecie. Działał Sejm Czterech Ziem — samorząd żydowski — a Kraków i Lublin słynęły z uczonych rabinów. W XVIII wieku narodził się chasydyzm; cadykowie z Leżajska, Lublina, Kocka czy Góry Kalwarii przyciągali tysiące wiernych.",
+     "W XIX wieku Żydzi współtworzyli przemysł Łodzi i Warszawy, kulturę jidysz i hebrajską. Przed II wojną światową w Polsce mieszkało ok. 3,3 mln Żydów — mniej więcej co dziesiąty obywatel.",
+     "W czasie wojny Niemcy zamknęli Żydów w gettach, a następnie zamordowali większość z nich w obozach zagłady na okupowanych ziemiach polskich — zginęło ok. 3 mln polskich Żydów. Po wojnie większość ocalałych wyjechała, m.in. po 1946 i 1968 roku. Od 1989 roku odradza się życie żydowskie i pamięć: działają gminy i synagogi, Festiwal Kultury Żydowskiej w Krakowie i Muzeum POLIN w Warszawie."
+    ]
+   },
+   "en": {
+    "name": "Jewish heritage",
+    "tagline": "A thousand years of Polish Jewish history",
+    "desc": "Synagogues, cemeteries, quarters and memorials: Kazimierz and Podgórze, Jewish Warsaw, the shtetls and synagogues of the east, Łódź and Wrocław, and Holocaust memorial sites. Men cover their heads in Jewish cemeteries; memorial sites call for particular respect.",
+    "history": [
+     "Jews came to the Polish lands at least from the 10th–11th centuries; in the 12th century Jewish minters struck coins with Hebrew inscriptions. In 1264 Duke Bolesław the Pious issued the Statute of Kalisz guaranteeing Jews protection, and Casimir the Great confirmed the privileges for the whole kingdom.",
+     "In the 16th–18th centuries the Commonwealth was home to the largest Jewish community in the world. The Council of Four Lands — a Jewish self-government — operated, and Kraków and Lublin were famous for their learned rabbis. Hasidism was born in the 18th century; the tzaddikim of Leżajsk, Lublin, Kock and Góra Kalwaria drew thousands of followers.",
+     "In the 19th century Jews helped build the industry of Łódź and Warsaw and Yiddish and Hebrew culture. Before World War II about 3.3 million Jews lived in Poland — roughly one in ten citizens.",
+     "During the war Germans confined Jews in ghettos and then murdered most of them in death camps in occupied Poland — about 3 million Polish Jews perished. After the war most survivors emigrated, including after 1946 and 1968. Since 1989 Jewish life and memory have been reviving: communities and synagogues, the Jewish Culture Festival in Kraków and the POLIN Museum in Warsaw."
+    ]
+   }
+  },
+  {
+   "id": "gory",
+   "art": "mountain",
+   "color": "#3F6560",
+   "pl": {
+    "name": "Górskie szlaki",
+    "tagline": "Tatry, Sudety, Beskidy, Pieniny, Bieszczady",
+    "desc": "Najważniejsze szczyty i trasy polskich gór z czasem przejścia i linkami do parków narodowych. Przed wyjściem sprawdź prognozę i komunikaty parku. Numer ratunkowy w górach: 985 lub +48 601 100 300 (TOPR/GOPR), aplikacja „Ratunek”. Mapy szlaków: mapa-turystyczna.pl.",
+    "history": [
+     "Turystyka górska w Polsce zaczęła się w XIX wieku od Tatr: w 1873 roku powstało Towarzystwo Tatrzańskie, które budowało schroniska i znakowało szlaki. Na przełomie wieków Zakopane stało się letnią stolicą kultury, a w 1909 roku powstało Tatrzańskie Ochotnicze Pogotowie Ratunkowe.",
+     "Główny Szlak Beskidzki (ok. 500 km, z Ustronia do Wołosatego) wytyczono w latach 1929–1935, a Główny Szlak Sudecki prowadzi przez całe Sudety. Dziś szlaki znakuje PTTK, a w parkach narodowych obowiązują ich regulaminy i opłaty.",
+     "Popularnym wyzwaniem jest Korona Gór Polski — 28 najwyższych szczytów polskich pasm, od Rysów (2499 m) po Łysicę i Ślężę. Trudność szlaków jest bardzo różna: od rodzinnych dolin po Orlą Perć, wymagającą doświadczenia i dobrych warunków."
+    ]
+   },
+   "en": {
+    "name": "Mountain trails",
+    "tagline": "Tatras, Sudetes, Beskids, Pieniny, Bieszczady",
+    "desc": "The key peaks and routes of the Polish mountains with walking times and links to the national parks. Check the forecast and park notices before you go. Mountain rescue: 985 or +48 601 100 300 (TOPR/GOPR), app “Ratunek”. Trail maps: mapa-turystyczna.pl.",
+    "history": [
+     "Mountain tourism in Poland began in the Tatras in the 19th century: the Tatra Society was founded in 1873 to build huts and mark trails. Around 1900 Zakopane became a summer capital of culture, and the Tatra Volunteer Rescue Service was founded in 1909.",
+     "The Main Beskid Trail (about 500 km, from Ustroń to Wołosate) was laid out in 1929–1935, and the Main Sudetes Trail crosses the whole Sudetes. Today trails are marked by PTTK, and national parks have their own rules and fees.",
+     "A popular challenge is the Crown of Polish Mountains — the 28 highest peaks of the Polish ranges, from Rysy (2,499 m) to Łysica and Ślęża. Difficulty varies hugely: from family valleys to Orla Perć, which needs experience and good conditions."
+    ]
+   }
+  },
+  {
+   "id": "narty",
+   "art": "ski",
+   "color": "#4F6F86",
+   "pl": {
+    "name": "Trasy narciarskie",
+    "tagline": "Najlepsze stoki Tatr, Beskidów i Sudetów",
+    "desc": "Największe i najlepiej oceniane ośrodki narciarskie w Polsce (m.in. laureaci rankingów sezonu 2025/2026) oraz centrum biegówek w Jakuszycach. Ceny karnetów, godziny i warunki śniegowe sprawdzaj na stronach ośrodków.",
+    "history": [
+     "Narty w polskich górach upowszechniły się na przełomie XIX i XX wieku w Zakopanem. W 1929, 1939 i 1962 roku odbyły się tam narciarskie mistrzostwa świata, a w 1936 roku otwarto kolej linową na Kasprowy Wierch.",
+     "Po 2000 roku polskie ośrodki przeszły modernizację: powstały gondole, szybkie koleje krzesełkowe i sztuczne naśnieżanie. Dziś największe stacje to m.in. Szczyrk, Białka Tatrzańska, Czarna Góra, Zieleniec i Szklarska Poręba."
+    ]
+   },
+   "en": {
+    "name": "Ski runs",
+    "tagline": "The best slopes of the Tatras, Beskids and Sudetes",
+    "desc": "The largest and best-rated ski resorts in Poland (including winners of the 2025/2026 rankings) and the cross-country centre in Jakuszyce. Check lift prices, hours and snow conditions on the resorts’ websites.",
+    "history": [
+     "Skiing spread in the Polish mountains around 1900 in Zakopane. The FIS World Championships were held there in 1929, 1939 and 1962, and the Kasprowy Wierch cable car opened in 1936.",
+     "After 2000 Polish resorts were modernised with gondolas, fast chairlifts and snowmaking. Today the largest include Szczyrk, Białka Tatrzańska, Czarna Góra, Zieleniec and Szklarska Poręba."
+    ]
+   }
+  },
+  {
+   "id": "rower",
+   "art": "bike",
+   "color": "#A9592A",
+   "pl": {
+    "name": "Rowerowe zjazdy",
+    "tagline": "Bike parki, enduro i singletracki",
+    "desc": "Trasy zjazdowe, enduro i singletracki: Bielsko-Biała, Szczyrk, Beskid Wyspowy, Pieniny, Góry Izerskie i Ziemia Kłodzka. Jeździj w kasku i ochraniaczach; sezon, godziny wyciągów i stan tras sprawdzaj u operatorów (np. w serwisie Trailforks).",
+    "history": [
+     "Kolarstwo grawitacyjne w Polsce rozwinęło się po 2010 roku: ośrodki narciarskie zaczęły latem uruchamiać wyciągi dla rowerów, a samorządy budować sieci singletracków. Bielsko-Biała z Enduro Trails nazywane jest stolicą polskiego enduro.",
+     "Trasy oznacza się zwykle kolorami trudności (zielony, niebieski, czerwony, czarny). Singletracki, takie jak Single Track pod Smrekiem czy Glacensis, są przyjazne rodzinom, a bike parki z wyciągiem oferują też trudne trasy zjazdowe."
+    ]
+   },
+   "en": {
+    "name": "Downhill biking",
+    "tagline": "Bike parks, enduro and singletracks",
+    "desc": "Downhill, enduro and singletrack trails: Bielsko-Biała, Szczyrk, the Beskid Wyspowy, the Pieniny, the Jizera Mountains and the Kłodzko Land. Ride with a helmet and pads; check the season, lift hours and trail status with the operators (for example on Trailforks).",
+    "history": [
+     "Gravity cycling took off in Poland after 2010: ski resorts began opening lifts for bikes in summer, and local authorities built singletrack networks. Bielsko-Biała with its Enduro Trails is called the capital of Polish enduro.",
+     "Trails are usually graded by colour (green, blue, red, black). Singletracks such as Single Track under Smrek or Glacensis are family-friendly, while lift-served bike parks also offer hard downhill lines."
+    ]
    }
   }
  ],
@@ -2005,6 +2130,2094 @@
      "ref": "place:sz-szymbark"
     }
    ]
+  },
+  {
+   "id": "chr-piastowski",
+   "theme": "chrzescijanstwo",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Kolebka chrześcijaństwa — Szlak Piastowski",
+    "intro": "Trasa po miejscach, w których rodziło się chrześcijańskie państwo Piastów: Ostrów Lednicki, Gniezno i Poznań, romańskie Strzelno i Kruszwica oraz Płock. Dwa dni samochodem."
+   },
+   "en": {
+    "name": "Cradle of Christianity — the Piast Route",
+    "intro": "A route through the places where the Christian Piast state was born: Ostrów Lednicki, Gniezno and Poznań, Romanesque Strzelno and Kruszwica, and Płock. Two days by car."
+   },
+   "stops": [
+    {
+     "ref": "place:le-lednica"
+    },
+    {
+     "ref": "place:po-ostrow-tumski"
+    },
+    {
+     "ref": "place:gn-katedra"
+    },
+    {
+     "ref": "poi:chr-trzemeszno"
+    },
+    {
+     "ref": "poi:chr-strzelno"
+    },
+    {
+     "ref": "poi:chr-kruszwica"
+    },
+    {
+     "ref": "place:pl-wzgorze-tumskie"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "chr-sanktuaria",
+   "theme": "chrzescijanstwo",
+   "mode": "driving",
+   "days": "5–6",
+   "pl": {
+    "name": "Sanktuaria i pielgrzymki",
+    "intro": "Najważniejsze polskie sanktuaria od Sudetów po Warmię: Wambierzyce, Jasna Góra, Wadowice, Kalwaria Zebrzydowska, Łagiewniki, Kodeń, Niepokalanów, Licheń, Gietrzwałd i Święta Lipka. To trasa przez całą Polskę — odcinki warto jechać osobno."
+   },
+   "en": {
+    "name": "Shrines and pilgrimages",
+    "intro": "Poland’s most important shrines from the Sudetes to Warmia: Wambierzyce, Jasna Góra, Wadowice, Kalwaria Zebrzydowska, Łagiewniki, Kodeń, Niepokalanów, Licheń, Gietrzwałd and Święta Lipka. It crosses the whole country — sections are best done separately."
+   },
+   "stops": [
+    {
+     "ref": "poi:chr-wambierzyce"
+    },
+    {
+     "ref": "place:cz-jasna-gora"
+    },
+    {
+     "ref": "poi:chr-wadowice"
+    },
+    {
+     "ref": "poi:chr-kalwaria"
+    },
+    {
+     "ref": "poi:chr-lagiewniki"
+    },
+    {
+     "ref": "poi:chr-koden"
+    },
+    {
+     "ref": "poi:chr-niepokalanow"
+    },
+    {
+     "ref": "place:li-sanktuarium"
+    },
+    {
+     "ref": "poi:chr-gietrzwald"
+    },
+    {
+     "ref": "place:sl-sanktuarium"
+    }
+   ]
+  },
+  {
+   "id": "chr-krakow",
+   "theme": "chrzescijanstwo",
+   "mode": "walking",
+   "days": "1",
+   "pl": {
+    "name": "Sakralny Kraków",
+    "intro": "Spacer od Wawelu przez romański kościół św. Andrzeja, Franciszkanów z witrażami Wyspiańskiego i Bazylikę Mariacką do Skałki; na koniec opactwo w Tyńcu (ok. 12 km, autobus lub rower)."
+   },
+   "en": {
+    "name": "Sacred Kraków",
+    "intro": "A walk from Wawel via the Romanesque St Andrew’s, the Franciscans with Wyspiański’s stained glass and St Mary’s Basilica to Skałka; finish at Tyniec Abbey (about 12 km, bus or bike)."
+   },
+   "stops": [
+    {
+     "ref": "place:kr-wawel"
+    },
+    {
+     "ref": "poi:chr-sw-andrzej"
+    },
+    {
+     "ref": "poi:chr-franciszkanie"
+    },
+    {
+     "ref": "place:kr-mariacki"
+    },
+    {
+     "ref": "poi:chr-skalka"
+    },
+    {
+     "ref": "poi:chr-tyniec"
+    }
+   ]
+  },
+  {
+   "id": "chr-unesco-drewno",
+   "theme": "chrzescijanstwo",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "UNESCO: Kościoły Pokoju, drewniane kościoły i cerkwie",
+    "intro": "Świątynie z Listy UNESCO: Kościoły Pokoju w Jaworze i Świdnicy, opactwo w Krzeszowie, drewniane kościoły Małopolski i Podkarpacia oraz łemkowska cerkiew w Kwiatoniu."
+   },
+   "en": {
+    "name": "UNESCO: Churches of Peace, wooden churches and tserkvas",
+    "intro": "UNESCO-listed churches: the Churches of Peace in Jawor and Świdnica, Krzeszów Abbey, wooden churches of Lesser Poland and Subcarpathia, and the Lemko tserkva in Kwiatoń."
+   },
+   "stops": [
+    {
+     "ref": "poi:chr-jawor"
+    },
+    {
+     "ref": "place:sw-kosciol-pokoju"
+    },
+    {
+     "ref": "place:kr-opactwo"
+    },
+    {
+     "ref": "poi:chr-debno"
+    },
+    {
+     "ref": "poi:chr-lipnica"
+    },
+    {
+     "ref": "poi:chr-binarowa"
+    },
+    {
+     "ref": "poi:chr-kwiaton"
+    },
+    {
+     "ref": "place:ha-kosciol"
+    }
+   ]
+  },
+  {
+   "id": "chr-polnoc",
+   "theme": "chrzescijanstwo",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Gotyk Pomorza i Warmii",
+    "intro": "Ceglany gotyk północy: Bazylika Mariacka w Gdańsku, katedra w Oliwie, cysterski Pelplin i Wzgórze Katedralne we Fromborku, gdzie pracował Mikołaj Kopernik."
+   },
+   "en": {
+    "name": "The Gothic of Pomerania and Warmia",
+    "intro": "The brick Gothic of the north: St Mary’s in Gdańsk, Oliwa Cathedral, Cistercian Pelplin and Cathedral Hill in Frombork, where Nicolaus Copernicus worked."
+   },
+   "stops": [
+    {
+     "ref": "place:gd-mariacka"
+    },
+    {
+     "ref": "place:gd-oliwa"
+    },
+    {
+     "ref": "place:pe-katedra"
+    },
+    {
+     "ref": "place:fr-wzgorze"
+    }
+   ]
+  },
+  {
+   "id": "chr-prawoslawie",
+   "theme": "chrzescijanstwo",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Prawosławie i dziedzictwo Wschodu",
+    "intro": "Podlasie wielu wyznań: Święta Góra Grabarka, sobór w Hajnówce, monaster w Supraślu i sobór św. Mikołaja w Białymstoku."
+   },
+   "en": {
+    "name": "Orthodoxy and the heritage of the East",
+    "intro": "Multi-faith Podlasie: the Holy Mount of Grabarka, the Hajnówka church, Supraśl Monastery and St Nicholas Cathedral in Białystok."
+   },
+   "stops": [
+    {
+     "ref": "place:gr-grabarka"
+    },
+    {
+     "ref": "poi:chr-hajnowka"
+    },
+    {
+     "ref": "poi:chr-suprasl"
+    },
+    {
+     "ref": "poi:chr-bialystok-mikolaj"
+    }
+   ]
+  },
+  {
+   "id": "jud-krakow",
+   "theme": "judaizm",
+   "mode": "walking",
+   "days": "1",
+   "pl": {
+    "name": "Żydowski Kraków — Kazimierz i Podgórze",
+    "intro": "Spacer po Kazimierzu — dawnym mieście żydowskim z synagogami Starą, Remuh, Tempel i Izaaka — oraz przez Wisłę do Podgórza: plac Bohaterów Getta i Fabryka Schindlera."
+   },
+   "en": {
+    "name": "Jewish Kraków — Kazimierz and Podgórze",
+    "intro": "A walk through Kazimierz — the former Jewish town with the Old, Remuh, Tempel and Isaac synagogues — and across the Vistula to Podgórze: Ghetto Heroes Square and Schindler’s Factory."
+   },
+   "stops": [
+    {
+     "ref": "poi:jud-stara-synagoga"
+    },
+    {
+     "ref": "poi:jud-remuh"
+    },
+    {
+     "ref": "poi:jud-tempel"
+    },
+    {
+     "ref": "poi:jud-izaak"
+    },
+    {
+     "ref": "poi:jud-podgorze"
+    },
+    {
+     "ref": "poi:jud-schindler"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "jud-warszawa",
+   "theme": "judaizm",
+   "mode": "walking",
+   "days": "1",
+   "pl": {
+    "name": "Żydowska Warszawa",
+    "intro": "Muranów i okolice: Muzeum POLIN i Pomnik Bohaterów Getta, Umschlagplatz, cmentarz przy Okopowej i synagoga Nożyków."
+   },
+   "en": {
+    "name": "Jewish Warsaw",
+    "intro": "Muranów and around: the POLIN Museum and the Ghetto Heroes Monument, Umschlagplatz, the Okopowa cemetery and the Nożyk Synagogue."
+   },
+   "stops": [
+    {
+     "ref": "poi:jud-polin"
+    },
+    {
+     "ref": "poi:jud-pomnik-getta"
+    },
+    {
+     "ref": "poi:jud-umschlagplatz"
+    },
+    {
+     "ref": "poi:jud-okopowa"
+    },
+    {
+     "ref": "poi:jud-nozyk"
+    }
+   ]
+  },
+  {
+   "id": "jud-sztetle",
+   "theme": "judaizm",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "Sztetle i synagogi wschodu",
+    "intro": "Barokowe i renesansowe synagogi oraz ślady miasteczek żydowskich: Tykocin, Włodawa, Lublin, Kazimierz Dolny, Zamość, Łańcut, Leżajsk i Lesko."
+   },
+   "en": {
+    "name": "Shtetls and synagogues of the east",
+    "intro": "Baroque and Renaissance synagogues and traces of Jewish small towns: Tykocin, Włodawa, Lublin, Kazimierz Dolny, Zamość, Łańcut, Leżajsk and Lesko."
+   },
+   "stops": [
+    {
+     "ref": "place:ty-synagoga"
+    },
+    {
+     "ref": "poi:jud-wlodawa"
+    },
+    {
+     "ref": "poi:jud-lublin"
+    },
+    {
+     "ref": "poi:jud-jeszywa"
+    },
+    {
+     "ref": "place:kd-rynek"
+    },
+    {
+     "ref": "poi:jud-zamosc"
+    },
+    {
+     "ref": "poi:jud-lancut"
+    },
+    {
+     "ref": "poi:jud-lezajsk"
+    },
+    {
+     "ref": "poi:jud-lesko"
+    }
+   ]
+  },
+  {
+   "id": "jud-lodz-wroclaw",
+   "theme": "judaizm",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Łódź, Wrocław i Góra Kalwaria",
+    "intro": "Miasta przemysłu, kultury i chasydyzmu: dwór cadyków w Górze Kalwarii, łódzki cmentarz i pałac Poznańskiego, Stacja Radegast oraz wrocławska synagoga pod Białym Bocianem i Stary Cmentarz Żydowski."
+   },
+   "en": {
+    "name": "Łódź, Wrocław and Góra Kalwaria",
+    "intro": "Cities of industry, culture and Hasidism: the rebbes’ court in Góra Kalwaria, the Łódź cemetery and the Poznański palace, Radegast Station, and Wrocław’s White Stork Synagogue and Old Jewish Cemetery."
+   },
+   "stops": [
+    {
+     "ref": "poi:jud-gora-kalwaria"
+    },
+    {
+     "ref": "place:lo-palac-poznanskiego"
+    },
+    {
+     "ref": "place:lo-cmentarz-zydowski"
+    },
+    {
+     "ref": "poi:jud-radegast"
+    },
+    {
+     "ref": "poi:jud-wroclaw"
+    },
+    {
+     "ref": "poi:jud-slezna"
+    }
+   ]
+  },
+  {
+   "id": "jud-pamiec",
+   "theme": "judaizm",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "Miejsca pamięci Zagłady",
+    "intro": "Dawne niemieckie obozy zagłady i koncentracyjne na okupowanych ziemiach polskich. To miejsca pamięci, nie atrakcje — warto zaplanować wizytę z przewodnikiem i zachować powagę."
+   },
+   "en": {
+    "name": "Holocaust memorial sites",
+    "intro": "Former German death and concentration camps in occupied Poland. These are places of remembrance, not attractions — plan a guided visit and behave with dignity."
+   },
+   "stops": [
+    {
+     "ref": "place:os-auschwitz"
+    },
+    {
+     "ref": "poi:jud-birkenau"
+    },
+    {
+     "ref": "poi:jud-chelmno"
+    },
+    {
+     "ref": "poi:jud-treblinka"
+    },
+    {
+     "ref": "poi:jud-sobibor"
+    },
+    {
+     "ref": "poi:jud-majdanek"
+    },
+    {
+     "ref": "poi:jud-belzec"
+    }
+   ]
+  },
+  {
+   "id": "gor-tatry",
+   "theme": "gory",
+   "mode": "walking",
+   "days": "3",
+   "pl": {
+    "name": "Tatry — klasyki",
+    "intro": "Najsłynniejsze miejsca polskich Tatr na kilka dni: Dolina Kościeliska, Giewont, Kasprowy Wierch i Hala Gąsienicowa, Morskie Oko, Dolina Pięciu Stawów, Rysy i — dla doświadczonych — Orla Perć."
+   },
+   "en": {
+    "name": "The Tatras — classics",
+    "intro": "The most famous places of the Polish Tatras over several days: Kościeliska Valley, Giewont, Kasprowy Wierch and Hala Gąsienicowa, Morskie Oko, the Five Ponds Valley, Rysy and — for the experienced — Orla Perć."
+   },
+   "stops": [
+    {
+     "ref": "poi:gor-koscieliska"
+    },
+    {
+     "ref": "poi:gor-giewont"
+    },
+    {
+     "ref": "place:ta-kasprowy"
+    },
+    {
+     "ref": "poi:gor-gasienicowa"
+    },
+    {
+     "ref": "poi:gor-orla-perc"
+    },
+    {
+     "ref": "poi:gor-piec-stawow"
+    },
+    {
+     "ref": "place:ta-morskie-oko"
+    },
+    {
+     "ref": "poi:gor-rysy"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "gor-sudety",
+   "theme": "gory",
+   "mode": "walking",
+   "days": "3",
+   "pl": {
+    "name": "Karkonosze i Sudety",
+    "intro": "Od Szrenicy i Śnieżki z Samotnią przez Wielką Sowę i Ślężę po Góry Stołowe (Szczeliniec, Błędne Skały) i Śnieżnik."
+   },
+   "en": {
+    "name": "The Karkonosze and the Sudetes",
+    "intro": "From Szrenica and Śnieżka with Samotnia via Wielka Sowa and Ślęża to the Table Mountains (Szczeliniec, Błędne Skały) and Śnieżnik."
+   },
+   "stops": [
+    {
+     "ref": "poi:gor-szrenica"
+    },
+    {
+     "ref": "place:kp-sniezka"
+    },
+    {
+     "ref": "poi:gor-samotnia"
+    },
+    {
+     "ref": "poi:gor-sleza"
+    },
+    {
+     "ref": "poi:gor-wielka-sowa"
+    },
+    {
+     "ref": "place:ka-szczeliniec"
+    },
+    {
+     "ref": "poi:gor-bledne-skaly"
+    },
+    {
+     "ref": "poi:gor-sniezn"
+    }
+   ]
+  },
+  {
+   "id": "gor-beskidy",
+   "theme": "gory",
+   "mode": "walking",
+   "days": "3",
+   "pl": {
+    "name": "Beskidy, Gorce i Pieniny",
+    "intro": "Skrzyczne, Babia Góra, Turbacz oraz pienińskie Trzy Korony i Sokolica nad Dunajcem."
+   },
+   "en": {
+    "name": "The Beskids, Gorce and Pieniny",
+    "intro": "Skrzyczne, Babia Góra, Turbacz and the Pieniny’s Trzy Korony and Sokolica above the Dunajec."
+   },
+   "stops": [
+    {
+     "ref": "poi:gor-skrzyczne"
+    },
+    {
+     "ref": "poi:gor-babia"
+    },
+    {
+     "ref": "poi:gor-turbacz"
+    },
+    {
+     "ref": "poi:gor-trzy-korony"
+    },
+    {
+     "ref": "poi:gor-sokolica"
+    }
+   ]
+  },
+  {
+   "id": "gor-bieszczady",
+   "theme": "gory",
+   "mode": "walking",
+   "days": "2",
+   "pl": {
+    "name": "Bieszczady — połoniny",
+    "intro": "Połonina Wetlińska z Chatką Puchatka, Połoniny Bieszczadzkie, Tarnica oraz dzikie Halicz i Rozsypaniec."
+   },
+   "en": {
+    "name": "The Bieszczady — mountain meadows",
+    "intro": "Połonina Wetlińska with Chatka Puchatka, the Bieszczady meadows, Tarnica and the wild Halicz and Rozsypaniec."
+   },
+   "stops": [
+    {
+     "ref": "poi:gor-wetlinska"
+    },
+    {
+     "ref": "place:bi-poloniny"
+    },
+    {
+     "ref": "poi:gor-tarnica"
+    },
+    {
+     "ref": "poi:gor-halicz"
+    }
+   ]
+  },
+  {
+   "id": "gor-swietokrzyskie",
+   "theme": "gory",
+   "mode": "walking",
+   "days": "1",
+   "pl": {
+    "name": "Góry Świętokrzyskie",
+    "intro": "Najstarsze polskie góry: widokowa Karczówka w Kielcach, Łysica z gołoborzami i Święty Krzyż z klasztorem — szlakiem Głównym Świętokrzyskim."
+   },
+   "en": {
+    "name": "The Świętokrzyskie Mountains",
+    "intro": "Poland’s oldest mountains: the Karczówka viewpoint in Kielce, Łysica with its rock fields and Święty Krzyż with its monastery — along the main Świętokrzyskie trail."
+   },
+   "stops": [
+    {
+     "ref": "place:ki-karczowka"
+    },
+    {
+     "ref": "place:sk-lysica"
+    },
+    {
+     "ref": "place:ns-swiety-krzyz"
+    }
+   ]
+  },
+  {
+   "id": "nar-podhale",
+   "theme": "narty",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "Narty w Tatrach i na Podhalu",
+    "intro": "Kasprowy Wierch z wysokogórskimi trasami, Kotelnica w Białce Tatrzańskiej, rodzinna Szymoszkowa w Zakopanem i Czorsztyn-Ski z widokiem na Pieniny."
+   },
+   "en": {
+    "name": "Skiing in the Tatras and Podhale",
+    "intro": "Kasprowy Wierch with high-mountain runs, Kotelnica in Białka Tatrzańska, family-friendly Szymoszkowa in Zakopane and Czorsztyn-Ski with Pieniny views."
+   },
+   "stops": [
+    {
+     "ref": "place:ta-kasprowy"
+    },
+    {
+     "ref": "poi:nar-szymoszkowa"
+    },
+    {
+     "ref": "poi:nar-kotelnica"
+    },
+    {
+     "ref": "poi:nar-kluszkowce"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "nar-beskidy",
+   "theme": "narty",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "Narty w Beskidach",
+    "intro": "Szczyrk Mountain Resort, Pilsko w Korbielowie, Wierchomla i Jaworzyna Krynicka."
+   },
+   "en": {
+    "name": "Skiing in the Beskids",
+    "intro": "Szczyrk Mountain Resort, Pilsko in Korbielów, Wierchomla and Jaworzyna Krynicka."
+   },
+   "stops": [
+    {
+     "ref": "poi:nar-szczyrk"
+    },
+    {
+     "ref": "poi:nar-pilsko"
+    },
+    {
+     "ref": "poi:nar-wierchomla"
+    },
+    {
+     "ref": "poi:nar-jaworzyna"
+    }
+   ]
+  },
+  {
+   "id": "nar-sudety",
+   "theme": "narty",
+   "mode": "driving",
+   "days": "3",
+   "pl": {
+    "name": "Narty w Sudetach",
+    "intro": "Ski Arena Szrenica, biegówki w Jakuszycach, Kopa w Karpaczu, Zieleniec i Czarna Góra."
+   },
+   "en": {
+    "name": "Skiing in the Sudetes",
+    "intro": "Ski Arena Szrenica, cross-country skiing in Jakuszyce, Kopa in Karpacz, Zieleniec and Czarna Góra."
+   },
+   "stops": [
+    {
+     "ref": "poi:nar-jakuszyce"
+    },
+    {
+     "ref": "poi:nar-szrenica"
+    },
+    {
+     "ref": "poi:nar-kopa"
+    },
+    {
+     "ref": "poi:nar-zieleniec"
+    },
+    {
+     "ref": "poi:nar-czarna-gora"
+    }
+   ]
+  },
+  {
+   "id": "row-beskidy",
+   "theme": "rower",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Enduro w Beskidach",
+    "intro": "Enduro Trails w Bielsku-Białej, Wilcze Ścieżki na Magurce, Szczyrk Bike Park, Kasina Bike Park i Kluszkowce nad Jeziorem Czorsztyńskim."
+   },
+   "en": {
+    "name": "Enduro in the Beskids",
+    "intro": "Enduro Trails in Bielsko-Biała, Wilcze Ścieżki on Magurka, Szczyrk Bike Park, Kasina Bike Park and Kluszkowce by Lake Czorsztyn."
+   },
+   "stops": [
+    {
+     "ref": "poi:row-bielsko"
+    },
+    {
+     "ref": "poi:row-wilcze"
+    },
+    {
+     "ref": "poi:row-szczyrk"
+    },
+    {
+     "ref": "poi:row-kasina"
+    },
+    {
+     "ref": "poi:row-kluszkowce"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "row-sudety",
+   "theme": "rower",
+   "mode": "driving",
+   "days": "2",
+   "pl": {
+    "name": "Singletracki i bike parki Sudetów",
+    "intro": "Single Track pod Smrekiem w Górach Izerskich, Singletrack Glacensis w Ziemi Kłodzkiej i Czarna Góra Bike Park."
+   },
+   "en": {
+    "name": "Sudetes singletracks and bike parks",
+    "intro": "Single Track under Smrek in the Jizera Mountains, Singletrack Glacensis in the Kłodzko Land and Czarna Góra Bike Park."
+   },
+   "stops": [
+    {
+     "ref": "poi:row-smrek"
+    },
+    {
+     "ref": "poi:row-glacensis"
+    },
+    {
+     "ref": "poi:row-czarna-gora"
+    }
+   ]
   }
- ]
+ ],
+ "pois": {
+  "chr-strzelno": {
+   "icon": "⛪",
+   "town": "Strzelno",
+   "lat": 52.628,
+   "lon": 18.1736,
+   "approx": true,
+   "pl": {
+    "name": "Romańskie kościoły w Strzelnie",
+    "desc": "Rotunda św. Prokopa i bazylika Świętej Trójcy z XII–XIII wieku należą do najcenniejszych zabytków romańskich w Polsce. W bazylice zachowały się słynne rzeźbione kolumny z personifikacjami cnót i przywar."
+   },
+   "en": {
+    "name": "Romanesque churches in Strzelno",
+    "desc": "The rotunda of St Procopius and the Holy Trinity basilica from the 12th–13th centuries are among the finest Romanesque monuments in Poland. The basilica keeps its famous carved columns personifying virtues and vices."
+   }
+  },
+  "chr-kruszwica": {
+   "icon": "⛪",
+   "town": "Kruszwica",
+   "lat": 52.6767,
+   "lon": 18.3317,
+   "approx": true,
+   "pl": {
+    "name": "Kolegiata w Kruszwicy",
+    "desc": "Romańska kolegiata św. Piotra i Pawła z XII wieku, zbudowana z granitowych ciosów nad jeziorem Gopło. Według tradycji w Kruszwicy mogła istnieć jedna z najstarszych siedzib biskupich Kujaw."
+   },
+   "en": {
+    "name": "Kruszwica collegiate church",
+    "desc": "The Romanesque collegiate church of Sts Peter and Paul from the 12th century, built of granite blocks by Lake Gopło. Tradition links Kruszwica with one of the oldest church centres of Kuyavia."
+   }
+  },
+  "chr-trzemeszno": {
+   "icon": "⛪",
+   "town": "Trzemeszno",
+   "lat": 52.5622,
+   "lon": 17.8226,
+   "approx": true,
+   "pl": {
+    "name": "Bazylika w Trzemesznie",
+    "desc": "Dawne opactwo kanoników regularnych, według tradycji związane z pobytem św. Wojciecha w drodze do Prus. Barokowe wnętrze kryje polichromie Franciszka Smuglewicza."
+   },
+   "en": {
+    "name": "Trzemeszno basilica",
+    "desc": "A former abbey of canons regular, traditionally linked with St Adalbert on his way to Prussia. The Baroque interior holds paintings by Franciszek Smuglewicz."
+   }
+  },
+  "chr-lagiewniki": {
+   "icon": "✝️",
+   "town": "Kraków",
+   "lat": 50.0187,
+   "lon": 19.9332,
+   "approx": true,
+   "pl": {
+    "name": "Sanktuarium Bożego Miłosierdzia w Łagiewnikach",
+    "desc": "Tu żyła i zmarła św. Faustyna Kowalska, a z jej objawień wyrósł kult Bożego Miłosierdzia znany na całym świecie. Bazylikę z 2002 roku konsekrował Jan Paweł II."
+   },
+   "en": {
+    "name": "Divine Mercy Sanctuary, Łagiewniki",
+    "desc": "St Faustina Kowalska lived and died here, and her revelations gave rise to the worldwide Divine Mercy devotion. The 2002 basilica was consecrated by John Paul II."
+   }
+  },
+  "chr-kalwaria": {
+   "icon": "⛪",
+   "town": "Kalwaria Zebrzydowska",
+   "lat": 49.8667,
+   "lon": 19.6767,
+   "approx": true,
+   "pl": {
+    "name": "Kalwaria Zebrzydowska (UNESCO)",
+    "desc": "Manierystyczny zespół klasztoru bernardynów i kilkudziesięciu kaplic dróżek założony w 1602 roku przez Mikołaja Zebrzydowskiego. Od 1999 roku na Liście Światowego Dziedzictwa UNESCO; w Wielkim Tygodniu odbywają się tu słynne misteria."
+   },
+   "en": {
+    "name": "Kalwaria Zebrzydowska (UNESCO)",
+    "desc": "A Mannerist complex of a Bernardine monastery and dozens of chapels founded in 1602 by Mikołaj Zebrzydowski. On the UNESCO World Heritage List since 1999; famous Passion plays take place here in Holy Week."
+   },
+   "www": "https://www.kalwaria.eu"
+  },
+  "chr-wadowice": {
+   "icon": "⛪",
+   "town": "Wadowice",
+   "lat": 49.8834,
+   "lon": 19.4929,
+   "approx": true,
+   "pl": {
+    "name": "Wadowice — dom rodzinny Jana Pawła II",
+    "desc": "Miasto, w którym w 1920 roku urodził się Karol Wojtyła. W kamienicy obok bazyliki działa muzeum Dom Rodzinny Jana Pawła II."
+   },
+   "en": {
+    "name": "Wadowice — John Paul II Family Home",
+    "desc": "The town where Karol Wojtyła was born in 1920. The house next to the basilica is the John Paul II Family Home museum."
+   }
+  },
+  "chr-niepokalanow": {
+   "icon": "✝️",
+   "town": "Niepokalanów",
+   "lat": 52.2216,
+   "lon": 20.4237,
+   "approx": true,
+   "pl": {
+    "name": "Niepokalanów",
+    "desc": "Klasztor franciszkanów założony w 1927 roku przez św. Maksymiliana Kolbego, który w 1941 roku oddał życie za współwięźnia w Auschwitz. Dziś sanktuarium i ważne centrum wydawnicze."
+   },
+   "en": {
+    "name": "Niepokalanów",
+    "desc": "A Franciscan friary founded in 1927 by St Maximilian Kolbe, who in 1941 gave his life for a fellow prisoner in Auschwitz. Today a shrine and an important publishing centre."
+   },
+   "www": "https://www.niepokalanow.pl"
+  },
+  "chr-gietrzwald": {
+   "icon": "✝️",
+   "town": "Gietrzwałd",
+   "lat": 53.7433,
+   "lon": 20.2445,
+   "approx": true,
+   "pl": {
+    "name": "Sanktuarium w Gietrzwałdzie",
+    "desc": "W 1877 roku dwie dziewczynki zgłosiły tu objawienia Matki Bożej, mówiącej po polsku na pruskiej wówczas Warmii. To jedyne objawienia maryjne w Polsce zatwierdzone przez Kościół."
+   },
+   "en": {
+    "name": "Gietrzwałd Sanctuary",
+    "desc": "In 1877 two girls reported apparitions of the Virgin Mary speaking Polish in what was then Prussian Warmia. They are the only Marian apparitions in Poland approved by the Church."
+   }
+  },
+  "chr-wambierzyce": {
+   "icon": "✝️",
+   "town": "Wambierzyce",
+   "lat": 50.4878,
+   "lon": 16.4467,
+   "approx": true,
+   "pl": {
+    "name": "Wambierzyce — „Śląska Jerozolima”",
+    "desc": "Barokowa bazylika na wzgórzu, do której prowadzą monumentalne schody, oraz kalwaria z dziesiątkami kaplic. Atrakcją jest też ruchoma szopka z XIX wieku."
+   },
+   "en": {
+    "name": "Wambierzyce — the “Silesian Jerusalem”",
+    "desc": "A Baroque basilica on a hill reached by monumental stairs, plus a calvary with dozens of chapels. A 19th-century mechanical nativity scene is another highlight."
+   }
+  },
+  "chr-koden": {
+   "icon": "✝️",
+   "town": "Kodeń",
+   "lat": 51.9128,
+   "lon": 23.6033,
+   "approx": true,
+   "pl": {
+    "name": "Sanktuarium w Kodniu",
+    "desc": "Sanktuarium Matki Bożej Kodeńskiej nad Bugiem, związane z obrazem przywiezionym z Rzymu przez Mikołaja Sapiehę w 1631 roku. Ważne miejsce pielgrzymek wschodniej Polski."
+   },
+   "en": {
+    "name": "Kodeń Sanctuary",
+    "desc": "The shrine of Our Lady of Kodeń on the Bug river, linked with the painting brought from Rome by Mikołaj Sapieha in 1631. An important pilgrimage site in eastern Poland."
+   }
+  },
+  "chr-skalka": {
+   "icon": "⛪",
+   "town": "Kraków",
+   "lat": 50.0478,
+   "lon": 19.9384,
+   "approx": true,
+   "pl": {
+    "name": "Skałka",
+    "desc": "Sanktuarium paulinów w miejscu męczeńskiej śmierci biskupa Stanisława w 1079 roku. W krypcie zasłużonych spoczywają m.in. Jan Długosz, Stanisław Wyspiański i Czesław Miłosz."
+   },
+   "en": {
+    "name": "Skałka",
+    "desc": "The Pauline shrine at the place where Bishop Stanislaus was martyred in 1079. The crypt of the distinguished holds Jan Długosz, Stanisław Wyspiański and Czesław Miłosz, among others."
+   }
+  },
+  "chr-franciszkanie": {
+   "icon": "⛪",
+   "town": "Kraków",
+   "lat": 50.059,
+   "lon": 19.9364,
+   "approx": true,
+   "pl": {
+    "name": "Bazylika Franciszkanów w Krakowie",
+    "desc": "Gotycki kościół z XIII wieku, słynny z secesyjnych polichromii i witraży Stanisława Wyspiańskiego, w tym „Bóg Ojciec — Stań się!”."
+   },
+   "en": {
+    "name": "Franciscan Basilica, Kraków",
+    "desc": "A 13th-century Gothic church famous for Art Nouveau paintings and stained glass by Stanisław Wyspiański, including “God the Father — Let It Be”."
+   }
+  },
+  "chr-sw-andrzej": {
+   "icon": "⛪",
+   "town": "Kraków",
+   "lat": 50.0566,
+   "lon": 19.9378,
+   "approx": true,
+   "pl": {
+    "name": "Kościół św. Andrzeja w Krakowie",
+    "desc": "Jeden z najlepiej zachowanych romańskich kościołów obronnych w Polsce, zbudowany pod koniec XI wieku przy ulicy Grodzkiej."
+   },
+   "en": {
+    "name": "St Andrew’s Church, Kraków",
+    "desc": "One of the best-preserved Romanesque fortified churches in Poland, built at the end of the 11th century on Grodzka Street."
+   }
+  },
+  "chr-tyniec": {
+   "icon": "⛪",
+   "town": "Kraków-Tyniec",
+   "lat": 50.0186,
+   "lon": 19.8206,
+   "approx": true,
+   "pl": {
+    "name": "Opactwo Benedyktynów w Tyńcu",
+    "desc": "Opactwo na wapiennym wzgórzu nad Wisłą, założone w XI wieku — jeden z najstarszych klasztorów w Polsce, wciąż zamieszkany przez benedyktynów."
+   },
+   "en": {
+    "name": "Benedictine Abbey in Tyniec",
+    "desc": "An abbey on a limestone hill above the Vistula founded in the 11th century — one of the oldest monasteries in Poland, still home to Benedictine monks."
+   },
+   "www": "https://tyniec.benedyktyni.pl"
+  },
+  "chr-jawor": {
+   "icon": "⛪",
+   "town": "Jawor",
+   "lat": 51.0544,
+   "lon": 16.1889,
+   "approx": true,
+   "pl": {
+    "name": "Kościół Pokoju w Jaworze (UNESCO)",
+    "desc": "Ewangelicki kościół z lat 1654–1655 o konstrukcji szachulcowej, zbudowany z drewna, gliny i słomy na mocy pokoju westfalskiego. Razem z kościołem w Świdnicy wpisany na listę UNESCO w 2001 roku."
+   },
+   "en": {
+    "name": "Church of Peace in Jawor (UNESCO)",
+    "desc": "A Lutheran half-timbered church from 1654–1655 built of wood, clay and straw under the Peace of Westphalia. Inscribed on the UNESCO list in 2001 together with the church in Świdnica."
+   }
+  },
+  "chr-debno": {
+   "icon": "⛪",
+   "town": "Dębno Podhalańskie",
+   "lat": 49.4705,
+   "lon": 20.2034,
+   "approx": true,
+   "pl": {
+    "name": "Kościół drewniany w Dębnie (UNESCO)",
+    "desc": "Gotycki modrzewiowy kościół z XV wieku z unikatową polichromią patronową. Należy do drewnianych kościołów południowej Małopolski wpisanych na listę UNESCO."
+   },
+   "en": {
+    "name": "Wooden church in Dębno (UNESCO)",
+    "desc": "A 15th-century Gothic larch-wood church with unique stencilled wall paintings. One of the wooden churches of southern Lesser Poland on the UNESCO list."
+   }
+  },
+  "chr-binarowa": {
+   "icon": "⛪",
+   "town": "Binarowa",
+   "lat": 49.756,
+   "lon": 21.2289,
+   "approx": true,
+   "pl": {
+    "name": "Kościół drewniany w Binarowej (UNESCO)",
+    "desc": "Gotycki drewniany kościół z około 1500 roku z bogatą renesansową i barokową polichromią. Część wpisu UNESCO „Drewniane kościoły południowej Małopolski”."
+   },
+   "en": {
+    "name": "Wooden church in Binarowa (UNESCO)",
+    "desc": "A Gothic wooden church from around 1500 with rich Renaissance and Baroque paintings. Part of the UNESCO site “Wooden Churches of Southern Lesser Poland”."
+   }
+  },
+  "chr-lipnica": {
+   "icon": "⛪",
+   "town": "Lipnica Murowana",
+   "lat": 49.7346,
+   "lon": 20.5276,
+   "approx": true,
+   "pl": {
+    "name": "Kościół św. Leonarda w Lipnicy Murowanej (UNESCO)",
+    "desc": "Mały drewniany kościół z XV wieku nad rzeką Uszwicą, wpisany na listę UNESCO. Lipnica słynie też z konkursu palm wielkanocnych."
+   },
+   "en": {
+    "name": "St Leonard’s Church in Lipnica Murowana (UNESCO)",
+    "desc": "A small 15th-century wooden church by the Uszwica river on the UNESCO list. Lipnica is also known for its Easter palm contest."
+   }
+  },
+  "chr-kwiaton": {
+   "icon": "⛪",
+   "town": "Kwiatoń",
+   "lat": 49.4972,
+   "lon": 21.154,
+   "approx": true,
+   "pl": {
+    "name": "Cerkiew w Kwiatoniu (UNESCO)",
+    "desc": "Łemkowska cerkiew z XVII wieku, uważana za jedną z najpiękniejszych w Polsce. Należy do wpisu UNESCO „Drewniane cerkwie w polskim i ukraińskim regionie Karpat”."
+   },
+   "en": {
+    "name": "Tserkva in Kwiatoń (UNESCO)",
+    "desc": "A 17th-century Lemko wooden church, considered one of the most beautiful in Poland. Part of the UNESCO site “Wooden Tserkvas of the Carpathian Region in Poland and Ukraine”."
+   }
+  },
+  "chr-hajnowka": {
+   "icon": "☦️",
+   "town": "Hajnówka",
+   "lat": 52.7464,
+   "lon": 23.585,
+   "approx": true,
+   "pl": {
+    "name": "Sobór Świętej Trójcy w Hajnówce",
+    "desc": "Nowoczesna świątynia prawosławna z lat 1973–1992 o oryginalnej architekturze. W Hajnówce odbywa się międzynarodowy festiwal muzyki cerkiewnej."
+   },
+   "en": {
+    "name": "Holy Trinity Orthodox Church, Hajnówka",
+    "desc": "A modern Orthodox church built 1973–1992 with original architecture. Hajnówka hosts an international festival of Orthodox church music."
+   }
+  },
+  "chr-suprasl": {
+   "icon": "☦️",
+   "town": "Supraśl",
+   "lat": 53.2069,
+   "lon": 23.3385,
+   "approx": true,
+   "pl": {
+    "name": "Monaster w Supraślu",
+    "desc": "Prawosławny monaster Zwiastowania Pańskiego założony na przełomie XV i XVI wieku, przez stulecia ośrodek unicki i prawosławny. Obok działa Muzeum Ikon."
+   },
+   "en": {
+    "name": "Supraśl Monastery",
+    "desc": "The Orthodox Monastery of the Annunciation founded around 1500, for centuries a Uniate and Orthodox centre. The Museum of Icons is next door."
+   }
+  },
+  "chr-bialystok-mikolaj": {
+   "icon": "☦️",
+   "town": "Białystok",
+   "lat": 53.1332,
+   "lon": 23.1563,
+   "approx": true,
+   "pl": {
+    "name": "Sobór św. Mikołaja w Białymstoku",
+    "desc": "Główna świątynia prawosławna Białegostoku z XIX wieku, z wnętrzem wzorowanym na soborze w Kijowie. Świadectwo wielowyznaniowej historii Podlasia."
+   },
+   "en": {
+    "name": "St Nicholas Orthodox Cathedral, Białystok",
+    "desc": "Białystok’s main Orthodox church from the 19th century, its interior modelled on a Kyiv cathedral. A witness to the multi-faith history of Podlasie."
+   }
+  },
+  "jud-stara-synagoga": {
+   "icon": "🕍",
+   "town": "Kraków",
+   "lat": 50.0513,
+   "lon": 19.9488,
+   "approx": true,
+   "pl": {
+    "name": "Stara Synagoga w Krakowie",
+    "desc": "Najstarsza zachowana synagoga w Polsce, z XV wieku, przebudowana w stylu renesansowym. Dziś oddział Muzeum Krakowa z wystawą o historii i kulturze Żydów."
+   },
+   "en": {
+    "name": "Old Synagogue, Kraków",
+    "desc": "The oldest surviving synagogue in Poland, from the 15th century, rebuilt in Renaissance style. Today a branch of the Museum of Kraków on Jewish history and culture."
+   },
+   "www": "https://muzeumkrakowa.pl"
+  },
+  "jud-remuh": {
+   "icon": "🕍",
+   "town": "Kraków",
+   "lat": 50.0525,
+   "lon": 19.949,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga i cmentarz Remuh",
+    "desc": "Czynna synagoga z XVI wieku i przylegający cmentarz, na którym spoczywa rabin Mojżesz Isserles (Remu) — jeden z największych autorytetów prawa żydowskiego."
+   },
+   "en": {
+    "name": "Remuh Synagogue and Cemetery",
+    "desc": "An active 16th-century synagogue and the adjoining cemetery where Rabbi Moses Isserles (the Remuh), one of the great authorities of Jewish law, is buried."
+   }
+  },
+  "jud-tempel": {
+   "icon": "🕍",
+   "town": "Kraków",
+   "lat": 50.0532,
+   "lon": 19.9455,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga Tempel",
+    "desc": "Postępowa synagoga z XIX wieku o bogatym, kolorowym wnętrzu. Jest jedną z głównych scen Festiwalu Kultury Żydowskiej."
+   },
+   "en": {
+    "name": "Tempel Synagogue",
+    "desc": "A 19th-century progressive synagogue with a rich, colourful interior. It is one of the main venues of the Jewish Culture Festival."
+   }
+  },
+  "jud-izaak": {
+   "icon": "🕍",
+   "town": "Kraków",
+   "lat": 50.0505,
+   "lon": 19.9456,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga Izaaka",
+    "desc": "Największa zachowana synagoga Kazimierza, ufundowana w XVII wieku przez kupca Izaaka Jakubowicza. Wnętrze zdobią odsłonięte fragmenty barokowej dekoracji."
+   },
+   "en": {
+    "name": "Isaac Synagogue",
+    "desc": "The largest surviving synagogue in Kazimierz, funded in the 17th century by the merchant Isaac Jakubowicz. Fragments of Baroque decoration survive inside."
+   }
+  },
+  "jud-podgorze": {
+   "icon": "🕯️",
+   "town": "Kraków",
+   "lat": 50.0464,
+   "lon": 19.9542,
+   "approx": true,
+   "pl": {
+    "name": "Plac Bohaterów Getta",
+    "desc": "Dawny plac Zgody w Podgórzu, z którego Niemcy deportowali Żydów z getta. Upamiętnia go instalacja z 70 metalowymi krzesłami."
+   },
+   "en": {
+    "name": "Ghetto Heroes Square",
+    "desc": "The former Zgody Square in Podgórze, from which Germans deported Jews from the ghetto. It is commemorated by an installation of 70 metal chairs."
+   }
+  },
+  "jud-schindler": {
+   "icon": "🕯️",
+   "town": "Kraków",
+   "lat": 50.0475,
+   "lon": 19.9617,
+   "approx": true,
+   "pl": {
+    "name": "Fabryka Schindlera",
+    "desc": "Muzeum w dawnej fabryce Oskara Schindlera, który ocalił ponad tysiąc Żydów. Wystawa „Kraków — czas okupacji 1939–1945”."
+   },
+   "en": {
+    "name": "Oskar Schindler’s Enamel Factory",
+    "desc": "A museum in the former factory of Oskar Schindler, who saved more than a thousand Jews. Exhibition “Kraków under Nazi Occupation 1939–1945”."
+   },
+   "www": "https://muzeumkrakowa.pl"
+  },
+  "jud-polin": {
+   "icon": "🏛️",
+   "town": "Warszawa",
+   "lat": 52.2495,
+   "lon": 20.9931,
+   "approx": true,
+   "pl": {
+    "name": "Muzeum Historii Żydów Polskich POLIN",
+    "desc": "Muzeum na terenie dawnego getta opowiada tysiącletnią historię Żydów w Polsce. W galerii stoi rekonstrukcja sklepienia drewnianej synagogi z Gwoźdźca."
+   },
+   "en": {
+    "name": "POLIN Museum of the History of Polish Jews",
+    "desc": "Located in the former ghetto, the museum tells the thousand-year history of Jews in Poland. Its gallery includes a reconstructed roof of the wooden synagogue of Gwoździec."
+   },
+   "www": "https://polin.pl"
+  },
+  "jud-pomnik-getta": {
+   "icon": "🕯️",
+   "town": "Warszawa",
+   "lat": 52.2497,
+   "lon": 20.9937,
+   "approx": true,
+   "pl": {
+    "name": "Pomnik Bohaterów Getta",
+    "desc": "Pomnik z 1948 roku upamiętniający powstanie w getcie warszawskim w 1943 roku. W 1970 roku uklęknął przed nim kanclerz Niemiec Willy Brandt."
+   },
+   "en": {
+    "name": "Monument to the Ghetto Heroes",
+    "desc": "A 1948 monument commemorating the 1943 Warsaw Ghetto Uprising. In 1970 German Chancellor Willy Brandt knelt before it."
+   }
+  },
+  "jud-umschlagplatz": {
+   "icon": "🕯️",
+   "town": "Warszawa",
+   "lat": 52.2591,
+   "lon": 20.995,
+   "approx": true,
+   "pl": {
+    "name": "Umschlagplatz",
+    "desc": "Miejsce, z którego w 1942 i 1943 roku Niemcy wywieźli setki tysięcy Żydów z getta do obozu zagłady w Treblince. Pomnik z wykutymi imionami."
+   },
+   "en": {
+    "name": "Umschlagplatz",
+    "desc": "The place from which in 1942 and 1943 Germans deported hundreds of thousands of Jews from the ghetto to the Treblinka death camp. A memorial bears carved first names."
+   }
+  },
+  "jud-nozyk": {
+   "icon": "🕍",
+   "town": "Warszawa",
+   "lat": 52.2366,
+   "lon": 20.9998,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga Nożyków",
+    "desc": "Jedyna przedwojenna synagoga Warszawy, która przetrwała wojnę. Zbudowana w latach 1898–1902, dziś czynna."
+   },
+   "en": {
+    "name": "Nożyk Synagogue",
+    "desc": "The only pre-war synagogue in Warsaw that survived the war. Built 1898–1902, it is active today."
+   }
+  },
+  "jud-okopowa": {
+   "icon": "🕯️",
+   "town": "Warszawa",
+   "lat": 52.2489,
+   "lon": 20.9767,
+   "approx": true,
+   "pl": {
+    "name": "Cmentarz żydowski przy Okopowej",
+    "desc": "Jeden z największych cmentarzy żydowskich w Europie, założony w 1806 roku, z ponad 200 tysiącami nagrobków. Spoczywają tu m.in. Ludwik Zamenhof i Ester Rachel Kamińska."
+   },
+   "en": {
+    "name": "Jewish Cemetery on Okopowa Street",
+    "desc": "One of the largest Jewish cemeteries in Europe, founded in 1806, with more than 200,000 gravestones. Ludwik Zamenhof and Ester Rachel Kamińska are among those buried here."
+   }
+  },
+  "jud-wlodawa": {
+   "icon": "🕍",
+   "town": "Włodawa",
+   "lat": 51.5503,
+   "lon": 23.5486,
+   "approx": true,
+   "pl": {
+    "name": "Zespół synagogalny we Włodawie",
+    "desc": "Barokowa Wielka Synagoga z XVIII wieku z zachowanym aron ha-kodesz, mała synagoga i dom kahalny. Dziś muzeum Pojezierza Łęczyńsko-Włodawskiego."
+   },
+   "en": {
+    "name": "Włodawa synagogue complex",
+    "desc": "An 18th-century Baroque Great Synagogue with a preserved Torah ark, a small synagogue and a community house. Today a regional museum."
+   }
+  },
+  "jud-lublin": {
+   "icon": "🕍",
+   "town": "Lublin",
+   "lat": 51.2484,
+   "lon": 22.5689,
+   "approx": true,
+   "pl": {
+    "name": "Brama Grodzka i dawna dzielnica żydowska w Lublinie",
+    "desc": "Brama oddzielała chrześcijańskie Stare Miasto od żydowskiego Podzamcza. Ośrodek „Brama Grodzka — Teatr NN” dokumentuje pamięć o lubelskich Żydach."
+   },
+   "en": {
+    "name": "Grodzka Gate and the former Jewish quarter of Lublin",
+    "desc": "The gate once separated the Christian Old Town from the Jewish Podzamcze. The “Grodzka Gate — NN Theatre” centre preserves the memory of Lublin’s Jews."
+   }
+  },
+  "jud-jeszywa": {
+   "icon": "🕍",
+   "town": "Lublin",
+   "lat": 51.2538,
+   "lon": 22.5713,
+   "approx": true,
+   "pl": {
+    "name": "Jeszywas Chachmej Lublin",
+    "desc": "Uczelnia rabiniczna otwarta w 1930 roku przez rabina Meira Szapirę, wówczas jedna z największych na świecie. Dziś znów ma w budynku synagogę."
+   },
+   "en": {
+    "name": "Yeshiva Chachmei Lublin",
+    "desc": "A rabbinical school opened in 1930 by Rabbi Meir Shapiro, then one of the largest in the world. The building again houses a synagogue."
+   }
+  },
+  "jud-zamosc": {
+   "icon": "🕍",
+   "town": "Zamość",
+   "lat": 50.7174,
+   "lon": 23.256,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga w Zamościu",
+    "desc": "Renesansowa synagoga z początku XVII wieku w obrębie Starego Miasta wpisanego na listę UNESCO. Po renowacji działa jako centrum kultury."
+   },
+   "en": {
+    "name": "Zamość Synagogue",
+    "desc": "A Renaissance synagogue from the early 17th century within the UNESCO-listed Old Town. After restoration it serves as a cultural centre."
+   }
+  },
+  "jud-lancut": {
+   "icon": "🕍",
+   "town": "Łańcut",
+   "lat": 50.0689,
+   "lon": 22.2296,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga w Łańcucie",
+    "desc": "Barokowa synagoga z 1761 roku z bogatą polichromią i stiukami. Należy dziś do Muzeum-Zamku w Łańcucie."
+   },
+   "en": {
+    "name": "Łańcut Synagogue",
+    "desc": "A Baroque synagogue from 1761 with rich paintings and stucco. It now belongs to the Castle Museum in Łańcut."
+   }
+  },
+  "jud-lezajsk": {
+   "icon": "🕯️",
+   "town": "Leżajsk",
+   "lat": 50.2645,
+   "lon": 22.4234,
+   "approx": true,
+   "pl": {
+    "name": "Ohel cadyka Elimelecha w Leżajsku",
+    "desc": "Grób cadyka Elimelecha (zm. 1787), jednego z twórców chasydyzmu w Polsce. W rocznicę śmierci przybywają tu chasydzi z całego świata."
+   },
+   "en": {
+    "name": "Ohel of Tzaddik Elimelech, Leżajsk",
+    "desc": "The grave of Tzaddik Elimelech (d. 1787), one of the founders of Hasidism in Poland. Hasidim from around the world come here on the anniversary of his death."
+   }
+  },
+  "jud-lesko": {
+   "icon": "🕯️",
+   "town": "Lesko",
+   "lat": 49.4703,
+   "lon": 22.3292,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga i kirkut w Lesku",
+    "desc": "Barokowa synagoga i jeden z najstarszych cmentarzy żydowskich w Polsce, z nagrobkami od XVI wieku na zboczu nad miastem."
+   },
+   "en": {
+    "name": "Lesko synagogue and Jewish cemetery",
+    "desc": "A Baroque synagogue and one of the oldest Jewish cemeteries in Poland, with gravestones from the 16th century on a slope above the town."
+   }
+  },
+  "jud-wroclaw": {
+   "icon": "🕍",
+   "town": "Wrocław",
+   "lat": 51.1101,
+   "lon": 17.0263,
+   "approx": true,
+   "pl": {
+    "name": "Synagoga pod Białym Bocianem",
+    "desc": "Klasycystyczna synagoga z 1829 roku, jedyna we Wrocławiu ocalała z nocy kryształowej. Dziś czynna i będąca centrum kultury żydowskiej."
+   },
+   "en": {
+    "name": "White Stork Synagogue",
+    "desc": "A Neoclassical synagogue from 1829, the only one in Wrocław that survived Kristallnacht. Today active and a centre of Jewish culture."
+   }
+  },
+  "jud-slezna": {
+   "icon": "🕯️",
+   "town": "Wrocław",
+   "lat": 51.0921,
+   "lon": 17.0236,
+   "approx": true,
+   "pl": {
+    "name": "Stary Cmentarz Żydowski we Wrocławiu",
+    "desc": "Cmentarz-muzeum przy ulicy Ślężnej, założony w 1856 roku, z okazałymi nagrobkami. Spoczywa tu m.in. Ferdinand Lassalle."
+   },
+   "en": {
+    "name": "Old Jewish Cemetery in Wrocław",
+    "desc": "A cemetery museum on Ślężna Street founded in 1856 with grand tombstones. Ferdinand Lassalle is among those buried here."
+   }
+  },
+  "jud-radegast": {
+   "icon": "🕯️",
+   "town": "Łódź",
+   "lat": 51.7953,
+   "lon": 19.4769,
+   "approx": true,
+   "pl": {
+    "name": "Stacja Radegast",
+    "desc": "Dawna stacja kolejowa, z której w latach 1941–1944 Niemcy deportowali Żydów z getta łódzkiego do obozów zagłady. Dziś Centrum Dialogu i miejsce pamięci."
+   },
+   "en": {
+    "name": "Radegast Station",
+    "desc": "A former railway station from which in 1941–1944 Germans deported Jews of the Łódź ghetto to death camps. Today a memorial."
+   }
+  },
+  "jud-gora-kalwaria": {
+   "icon": "🕍",
+   "town": "Góra Kalwaria",
+   "lat": 51.9767,
+   "lon": 21.2153,
+   "approx": true,
+   "pl": {
+    "name": "Góra Kalwaria — dwór cadyków z Ger",
+    "desc": "Miasteczko było siedzibą dynastii chasydzkiej Ger (Gur), jednej z największych w przedwojennej Polsce. Zachowały się budynki dworu cadyka i cmentarz."
+   },
+   "en": {
+    "name": "Góra Kalwaria — the court of the Ger rebbes",
+    "desc": "The town was the seat of the Ger (Gur) Hasidic dynasty, one of the largest in pre-war Poland. Buildings of the rebbe’s court and the cemetery survive."
+   }
+  },
+  "jud-birkenau": {
+   "icon": "🕯️",
+   "town": "Brzezinka",
+   "lat": 50.0359,
+   "lon": 19.1783,
+   "approx": true,
+   "pl": {
+    "name": "Auschwitz II-Birkenau",
+    "desc": "Największy niemiecki obóz koncentracyjny i zagłady; zginęło tu ok. 1,1 mln ludzi, w większości Żydów. Zwiedzanie z przewodnikiem zalecane, wejście z rezerwacją."
+   },
+   "en": {
+    "name": "Auschwitz II-Birkenau",
+    "desc": "The largest German concentration and extermination camp; about 1.1 million people were murdered here, most of them Jews. Guided visits recommended; entry by reservation."
+   },
+   "www": "https://www.auschwitz.org"
+  },
+  "jud-majdanek": {
+   "icon": "🕯️",
+   "town": "Lublin",
+   "lat": 51.2203,
+   "lon": 22.6006,
+   "approx": true,
+   "pl": {
+    "name": "Państwowe Muzeum na Majdanku",
+    "desc": "Niemiecki obóz koncentracyjny na przedmieściach Lublina z zachowanymi barakami, komorami gazowymi i Mauzoleum z prochami ofiar."
+   },
+   "en": {
+    "name": "State Museum at Majdanek",
+    "desc": "A German concentration camp on the outskirts of Lublin with preserved barracks, gas chambers and the Mausoleum holding victims’ ashes."
+   },
+   "www": "https://www.majdanek.eu"
+  },
+  "jud-treblinka": {
+   "icon": "🕯️",
+   "town": "Treblinka",
+   "lat": 52.6311,
+   "lon": 22.0522,
+   "approx": true,
+   "pl": {
+    "name": "Miejsce Pamięci w Treblince",
+    "desc": "Obóz zagłady, w którym Niemcy zamordowali ok. 800–900 tysięcy Żydów, głównie z gett Warszawy i Polski centralnej. Pomnik z 17 tysięcy kamieni."
+   },
+   "en": {
+    "name": "Treblinka Memorial",
+    "desc": "A death camp where Germans murdered about 800,000–900,000 Jews, mainly from the ghettos of Warsaw and central Poland. A memorial of 17,000 stones."
+   }
+  },
+  "jud-belzec": {
+   "icon": "🕯️",
+   "town": "Bełżec",
+   "lat": 50.3717,
+   "lon": 23.4573,
+   "approx": true,
+   "pl": {
+    "name": "Muzeum — Miejsce Pamięci w Bełżcu",
+    "desc": "Pierwszy obóz akcji „Reinhardt”, w którym w 1942 roku zginęło ok. 450 tysięcy Żydów. Teren upamiętnia rozległe pole z żużla i „droga ofiar”."
+   },
+   "en": {
+    "name": "Bełżec Memorial and Museum",
+    "desc": "The first camp of Operation Reinhard, where about 450,000 Jews were murdered in 1942. The site is marked by a field of slag and a path of the victims."
+   },
+   "www": "https://www.belzec.eu"
+  },
+  "jud-sobibor": {
+   "icon": "🕯️",
+   "town": "Sobibór",
+   "lat": 51.4475,
+   "lon": 23.5933,
+   "approx": true,
+   "pl": {
+    "name": "Muzeum i Miejsce Pamięci w Sobiborze",
+    "desc": "Obóz zagłady, w którym zginęło ok. 170–250 tysięcy Żydów. 14 października 1943 roku więźniowie wzniecili tu powstanie i masową ucieczkę."
+   },
+   "en": {
+    "name": "Sobibór Museum and Memorial",
+    "desc": "A death camp where about 170,000–250,000 Jews were murdered. On 14 October 1943 prisoners staged an uprising and mass escape here."
+   },
+   "www": "https://www.sobibor-memorial.eu"
+  },
+  "jud-chelmno": {
+   "icon": "🕯️",
+   "town": "Chełmno nad Nerem",
+   "lat": 52.1556,
+   "lon": 18.73,
+   "approx": true,
+   "pl": {
+    "name": "Muzeum Byłego Niemieckiego Obozu Zagłady Kulmhof",
+    "desc": "Pierwszy niemiecki obóz zagłady (od grudnia 1941), gdzie mordowano w samochodach-komorach gazowych, głównie Żydów z getta łódzkiego."
+   },
+   "en": {
+    "name": "Kulmhof Extermination Camp Museum, Chełmno",
+    "desc": "The first German extermination camp (from December 1941), where people — mainly Jews of the Łódź ghetto — were murdered in gas vans."
+   }
+  },
+  "gor-rysy": {
+   "icon": "⛰️",
+   "town": "Tatry",
+   "lat": 49.1795,
+   "lon": 20.0881,
+   "approx": true,
+   "pl": {
+    "name": "Rysy (2499 m)",
+    "desc": "Najwyższy szczyt Polski na granicy ze Słowacją. Szlak czerwony znad Morskiego Oka przez Czarny Staw: wymagający, z łańcuchami w górnej części, ok. 4 h w górę. Tylko w dobrych warunkach."
+   },
+   "en": {
+    "name": "Rysy (2,499 m)",
+    "desc": "Poland’s highest peak on the border with Slovakia. The red trail from Morskie Oko via Czarny Staw is demanding with chains near the top, about 4 h up. Only in good conditions."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-giewont": {
+   "icon": "⛰️",
+   "town": "Tatry",
+   "lat": 49.2509,
+   "lon": 19.9339,
+   "approx": true,
+   "pl": {
+    "name": "Giewont (1894 m)",
+    "desc": "Symbol Zakopanego z 15-metrowym krzyżem z 1901 roku. Popularne wejście z Kuźnic przez Halę Kondratową; ostatni odcinek z łańcuchami bywa zatłoczony, w burzy niebezpieczny."
+   },
+   "en": {
+    "name": "Giewont (1,894 m)",
+    "desc": "The symbol of Zakopane with a 15-metre cross from 1901. A popular climb from Kuźnice via Hala Kondratowa; the final chained section gets crowded and is dangerous in storms."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-piec-stawow": {
+   "icon": "⛰️",
+   "town": "Tatry",
+   "lat": 49.2132,
+   "lon": 20.0475,
+   "approx": true,
+   "pl": {
+    "name": "Dolina Pięciu Stawów Polskich",
+    "desc": "Wysokogórska dolina z najwyżej położonym schroniskiem w polskich Tatrach. Dojście z Palenicy Białczańskiej obok Siklawy, największego wodospadu w Polsce."
+   },
+   "en": {
+    "name": "Valley of Five Polish Ponds",
+    "desc": "A high-mountain valley with the highest-situated hut in the Polish Tatras. Approach from Palenica Białczańska past Siklawa, the largest waterfall in Poland."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-orla-perc": {
+   "icon": "⛰️",
+   "town": "Tatry",
+   "lat": 49.2189,
+   "lon": 20.0181,
+   "approx": true,
+   "pl": {
+    "name": "Orla Perć",
+    "desc": "Najtrudniejszy znakowany szlak w polskich Tatrach (z Zawratu na Krzyżne), ze sztucznymi ułatwieniami i ekspozycją. Tylko dla doświadczonych; część odcinków jest jednokierunkowa — sprawdź aktualne zasady TPN."
+   },
+   "en": {
+    "name": "Orla Perć",
+    "desc": "The hardest marked trail in the Polish Tatras (Zawrat to Krzyżne), exposed and with fixed chains. For experienced hikers only; some sections are one-way — check current TPN rules."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-koscieliska": {
+   "icon": "🥾",
+   "town": "Tatry",
+   "lat": 49.2652,
+   "lon": 19.8697,
+   "approx": true,
+   "pl": {
+    "name": "Dolina Kościeliska",
+    "desc": "Jedna z najpiękniejszych dolin Tatr Zachodnich, łatwa i rodzinna. Po drodze Jaskinia Mroźna, wąwóz Kraków i schronisko na Hali Ornak."
+   },
+   "en": {
+    "name": "Kościeliska Valley",
+    "desc": "One of the most beautiful valleys of the Western Tatras, easy and family-friendly. Along the way: Mroźna Cave, the Kraków gorge and the Hala Ornak hut."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-gasienicowa": {
+   "icon": "🥾",
+   "town": "Tatry",
+   "lat": 49.2433,
+   "lon": 20.0072,
+   "approx": true,
+   "pl": {
+    "name": "Hala Gąsienicowa i Murowaniec",
+    "desc": "Rozległa hala ze schroniskiem Murowaniec, punkt startowy na Kościelec, Świnicę i Orlą Perć. Dojście z Kuźnic przez Boczań, ok. 2 h."
+   },
+   "en": {
+    "name": "Hala Gąsienicowa and Murowaniec hut",
+    "desc": "A broad meadow with the Murowaniec hut, the starting point for Kościelec, Świnica and Orla Perć. About 2 h from Kuźnice via Boczań."
+   },
+   "www": "https://tpn.pl"
+  },
+  "gor-szrenica": {
+   "icon": "⛰️",
+   "town": "Karkonosze",
+   "lat": 50.7928,
+   "lon": 15.5135,
+   "approx": true,
+   "pl": {
+    "name": "Szrenica (1362 m)",
+    "desc": "Szczyt nad Szklarską Porębą ze schroniskiem i granitowymi skałkami. Wejście szlakiem albo wjazd kolejką, dalej grzbietem Karkonoszy do Śnieżnych Kotłów."
+   },
+   "en": {
+    "name": "Szrenica (1,362 m)",
+    "desc": "A summit above Szklarska Poręba with a hut and granite tors. Hike up or take the chairlift, then follow the Karkonosze ridge to the Śnieżne Kotły cirques."
+   },
+   "www": "https://kpnmab.pl"
+  },
+  "gor-samotnia": {
+   "icon": "🥾",
+   "town": "Karkonosze",
+   "lat": 50.7542,
+   "lon": 15.7069,
+   "approx": true,
+   "pl": {
+    "name": "Samotnia nad Małym Stawem",
+    "desc": "Jedno z najbardziej malowniczych schronisk w Polsce, nad polodowcowym Małym Stawem. Dojście z Karpacza przez Świątynię Wang, ok. 2 h."
+   },
+   "en": {
+    "name": "Samotnia hut by Mały Staw",
+    "desc": "One of the most picturesque huts in Poland, by the glacial Mały Staw lake. About 2 h from Karpacz via the Wang Temple."
+   },
+   "www": "https://kpnmab.pl"
+  },
+  "gor-bledne-skaly": {
+   "icon": "🥾",
+   "town": "Góry Stołowe",
+   "lat": 50.4806,
+   "lon": 16.2903,
+   "approx": true,
+   "pl": {
+    "name": "Błędne Skały",
+    "desc": "Skalny labirynt z wąskimi szczelinami w Parku Narodowym Gór Stołowych, łatwy spacer na ok. godzinę. W sezonie wjazd autem ograniczony."
+   },
+   "en": {
+    "name": "Błędne Skały (Errant Rocks)",
+    "desc": "A rock labyrinth with narrow crevices in Stołowe Mountains National Park, an easy walk of about an hour. Car access is restricted in season."
+   },
+   "www": "https://www.pngs.com.pl"
+  },
+  "gor-sniezn": {
+   "icon": "⛰️",
+   "town": "Masyw Śnieżnika",
+   "lat": 50.2072,
+   "lon": 16.8475,
+   "approx": true,
+   "pl": {
+    "name": "Śnieżnik (1425 m)",
+    "desc": "Najwyższy szczyt Masywu Śnieżnika, w Koronie Gór Polski, z rozległą panoramą. Poniżej schronisko na Hali pod Śnieżnikiem."
+   },
+   "en": {
+    "name": "Śnieżnik (1,425 m)",
+    "desc": "The highest peak of the Śnieżnik massif, in the Crown of Polish Mountains, with a wide panorama. Below lies the hut on Hala pod Śnieżnikiem."
+   }
+  },
+  "gor-sleza": {
+   "icon": "⛰️",
+   "town": "Masyw Ślęży",
+   "lat": 50.865,
+   "lon": 16.7086,
+   "approx": true,
+   "pl": {
+    "name": "Ślęża (718 m)",
+    "desc": "Samotna góra koło Wrocławia, dawne miejsce kultu pogańskiego, z kościołem i wieżą widokową na szczycie. Wejście z Sobótki ok. 1,5 h."
+   },
+   "en": {
+    "name": "Ślęża (718 m)",
+    "desc": "A solitary mountain near Wrocław, once a pagan cult site, with a church and lookout tower on top. About 1.5 h from Sobótka."
+   }
+  },
+  "gor-wielka-sowa": {
+   "icon": "⛰️",
+   "town": "Góry Sowie",
+   "lat": 50.6808,
+   "lon": 16.4851,
+   "approx": true,
+   "pl": {
+    "name": "Wielka Sowa (1015 m)",
+    "desc": "Najwyższy szczyt Gór Sowich z kamienną wieżą widokową. W okolicy podziemne kompleksy „Riese” z czasów II wojny."
+   },
+   "en": {
+    "name": "Wielka Sowa (1,015 m)",
+    "desc": "The highest peak of the Owl Mountains with a stone lookout tower. The underground WWII “Riese” complexes are nearby."
+   }
+  },
+  "gor-babia": {
+   "icon": "⛰️",
+   "town": "Beskid Żywiecki",
+   "lat": 49.5731,
+   "lon": 19.5294,
+   "approx": true,
+   "pl": {
+    "name": "Babia Góra (1725 m)",
+    "desc": "„Królowa Beskidów” i „Matka Niepogód” — najwyższy szczyt Beskidów, rezerwat biosfery UNESCO. Pogoda zmienia się tu bardzo szybko."
+   },
+   "en": {
+    "name": "Babia Góra (1,725 m)",
+    "desc": "The “Queen of the Beskids” and “Mother of Bad Weather” — the highest peak of the Beskids and a UNESCO biosphere reserve. Weather changes very quickly here."
+   },
+   "www": "https://bgpn.pl"
+  },
+  "gor-trzy-korony": {
+   "icon": "⛰️",
+   "town": "Pieniny",
+   "lat": 49.4148,
+   "lon": 20.415,
+   "approx": true,
+   "pl": {
+    "name": "Trzy Korony (982 m)",
+    "desc": "Najsłynniejszy szczyt Pienin z platformą widokową na Okrąglicy, z widokiem na przełom Dunajca i Tatry. Wejście z Krościenka lub Sromowiec, ok. 2 h."
+   },
+   "en": {
+    "name": "Trzy Korony (982 m)",
+    "desc": "The most famous peak of the Pieniny with a viewing platform on Okrąglica overlooking the Dunajec gorge and the Tatras. About 2 h from Krościenko or Sromowce."
+   },
+   "www": "https://www.pieninypn.pl"
+  },
+  "gor-sokolica": {
+   "icon": "⛰️",
+   "town": "Pieniny",
+   "lat": 49.4176,
+   "lon": 20.4442,
+   "approx": true,
+   "pl": {
+    "name": "Sokolica (747 m)",
+    "desc": "Skała nad Dunajcem ze słynną reliktową sosną (uszkodzoną w 2018 roku). Popularne przejście ze Szczawnicy, z przeprawą łodzią przez Dunajec."
+   },
+   "en": {
+    "name": "Sokolica (747 m)",
+    "desc": "A rock above the Dunajec with its famous relict pine (damaged in 2018). A popular walk from Szczawnica with a boat crossing of the Dunajec."
+   },
+   "www": "https://www.pieninypn.pl"
+  },
+  "gor-turbacz": {
+   "icon": "⛰️",
+   "town": "Gorce",
+   "lat": 49.543,
+   "lon": 20.111,
+   "approx": true,
+   "pl": {
+    "name": "Turbacz (1310 m)",
+    "desc": "Najwyższy szczyt Gorców z dużym schroniskiem PTTK i widokiem na Tatry. Szlaki z Nowego Targu, Rabki i Ochotnicy."
+   },
+   "en": {
+    "name": "Turbacz (1,310 m)",
+    "desc": "The highest peak of the Gorce with a large PTTK hut and views of the Tatras. Trails from Nowy Targ, Rabka and Ochotnica."
+   }
+  },
+  "gor-skrzyczne": {
+   "icon": "⛰️",
+   "town": "Beskid Śląski",
+   "lat": 49.6847,
+   "lon": 19.0303,
+   "approx": true,
+   "pl": {
+    "name": "Skrzyczne (1257 m)",
+    "desc": "Najwyższy szczyt Beskidu Śląskiego nad Szczyrkiem, z wieżą przekaźnikową i schroniskiem. Zimą ośrodek narciarski, latem szlaki i kolej."
+   },
+   "en": {
+    "name": "Skrzyczne (1,257 m)",
+    "desc": "The highest peak of the Silesian Beskids above Szczyrk, with a transmitter mast and hut. A ski area in winter, trails and a chairlift in summer."
+   }
+  },
+  "gor-tarnica": {
+   "icon": "⛰️",
+   "town": "Bieszczady",
+   "lat": 49.075,
+   "lon": 22.7264,
+   "approx": true,
+   "pl": {
+    "name": "Tarnica (1346 m)",
+    "desc": "Najwyższy szczyt polskich Bieszczadów z krzyżem i panoramą połonin. Wejście z Wołosatego ok. 2,5 h; w parku narodowym obowiązują bilety."
+   },
+   "en": {
+    "name": "Tarnica (1,346 m)",
+    "desc": "The highest peak of the Polish Bieszczady with a cross and a panorama of the poloninas. About 2.5 h from Wołosate; national park tickets apply."
+   },
+   "www": "https://www.bdpn.pl"
+  },
+  "gor-wetlinska": {
+   "icon": "🥾",
+   "town": "Bieszczady",
+   "lat": 49.1515,
+   "lon": 22.5376,
+   "approx": true,
+   "pl": {
+    "name": "Połonina Wetlińska i Chatka Puchatka",
+    "desc": "Rozległa połonina z kultowym schroniskiem Chatka Puchatka. Najkrótsze wejście z Przełęczy Wyżnej, ok. 1,5 h."
+   },
+   "en": {
+    "name": "Połonina Wetlińska and Chatka Puchatka",
+    "desc": "A broad mountain meadow with the cult hut Chatka Puchatka. Shortest approach from Przełęcz Wyżna, about 1.5 h."
+   },
+   "www": "https://www.bdpn.pl"
+  },
+  "gor-halicz": {
+   "icon": "⛰️",
+   "town": "Bieszczady",
+   "lat": 49.0675,
+   "lon": 22.762,
+   "approx": true,
+   "pl": {
+    "name": "Halicz i Rozsypaniec",
+    "desc": "Dzikie szczyty na wschodnim krańcu Bieszczadów z widokiem na Ukrainę. Często łączone z Tarnicą w pętlę z Wołosatego."
+   },
+   "en": {
+    "name": "Halicz and Rozsypaniec",
+    "desc": "Wild peaks on the eastern edge of the Bieszczady with views into Ukraine. Often combined with Tarnica in a loop from Wołosate."
+   },
+   "www": "https://www.bdpn.pl"
+  },
+  "nar-kotelnica": {
+   "icon": "⛷️",
+   "town": "Białka Tatrzańska",
+   "lat": 49.3936,
+   "lon": 20.1081,
+   "approx": true,
+   "pl": {
+    "name": "Kotelnica Białczańska",
+    "desc": "Największy ośrodek na Podhalu: ok. 14 km łagodnych tras i 7 kolei krzesełkowych, z widokiem na Tatry. W kompleksie także termy."
+   },
+   "en": {
+    "name": "Kotelnica Białczańska",
+    "desc": "The largest resort in Podhale: about 14 km of gentle runs and 7 chairlifts with Tatra views. Thermal pools nearby."
+   },
+   "www": "https://www.kotelnica.pl"
+  },
+  "nar-szymoszkowa": {
+   "icon": "⛷️",
+   "town": "Zakopane",
+   "lat": 49.303,
+   "lon": 19.9378,
+   "approx": true,
+   "pl": {
+    "name": "Polana Szymoszkowa",
+    "desc": "Rodzinna stacja w Zakopanem z krzesełkiem i oświetlonymi trasami, dobra na naukę jazdy."
+   },
+   "en": {
+    "name": "Polana Szymoszkowa",
+    "desc": "A family ski area in Zakopane with a chairlift and floodlit runs, good for learning."
+   }
+  },
+  "nar-szczyrk": {
+   "icon": "⛷️",
+   "town": "Szczyrk",
+   "lat": 49.7136,
+   "lon": 19.027,
+   "approx": true,
+   "pl": {
+    "name": "Szczyrk Mountain Resort",
+    "desc": "Największy ośrodek w Beskidach, laureat rankingów sezonu 2025/2026, z gondolą i siecią połączonych tras. Obok COS Skrzyczne."
+   },
+   "en": {
+    "name": "Szczyrk Mountain Resort",
+    "desc": "The largest resort in the Beskids, a winner of the 2025/2026 rankings, with a gondola and a network of linked runs. COS Skrzyczne is next door."
+   },
+   "www": "https://www.szczyrkowski.pl"
+  },
+  "nar-jaworzyna": {
+   "icon": "⛷️",
+   "town": "Krynica-Zdrój",
+   "lat": 49.414,
+   "lon": 20.993,
+   "approx": true,
+   "pl": {
+    "name": "Jaworzyna Krynicka",
+    "desc": "Ośrodek z gondolą Polskich Kolei Linowych i długimi trasami w Beskidzie Sądeckim. Po nartach — uzdrowiskowa Krynica."
+   },
+   "en": {
+    "name": "Jaworzyna Krynicka",
+    "desc": "A resort with a Polish Cable Railways gondola and long runs in the Beskid Sądecki. After skiing — the spa town of Krynica."
+   },
+   "www": "https://www.pkl.pl"
+  },
+  "nar-wierchomla": {
+   "icon": "⛷️",
+   "town": "Wierchomla",
+   "lat": 49.414,
+   "lon": 20.798,
+   "approx": true,
+   "pl": {
+    "name": "Wierchomla",
+    "desc": "Stacja w Beskidzie Sądeckim, połączona trasą ze Szczawnikiem, z widokiem na Tatry przy dobrej pogodzie."
+   },
+   "en": {
+    "name": "Wierchomla",
+    "desc": "A ski area in the Beskid Sądecki linked with Szczawnik, with Tatra views in good weather."
+   }
+  },
+  "nar-pilsko": {
+   "icon": "⛷️",
+   "town": "Korbielów",
+   "lat": 49.566,
+   "lon": 19.346,
+   "approx": true,
+   "pl": {
+    "name": "Pilsko — Korbielów",
+    "desc": "Jeden z najwyżej położonych ośrodków w Beskidach na stokach Pilska, z długim sezonem."
+   },
+   "en": {
+    "name": "Pilsko — Korbielów",
+    "desc": "One of the highest-situated resorts in the Beskids on the slopes of Pilsko, with a long season."
+   }
+  },
+  "nar-kluszkowce": {
+   "icon": "⛷️",
+   "town": "Kluszkowce",
+   "lat": 49.43,
+   "lon": 20.319,
+   "approx": true,
+   "pl": {
+    "name": "Czorsztyn-Ski Kluszkowce",
+    "desc": "Ośrodek na górze Wdżar z widokiem na Jezioro Czorsztyńskie i Pieniny; latem bike park."
+   },
+   "en": {
+    "name": "Czorsztyn-Ski Kluszkowce",
+    "desc": "A resort on Mount Wdżar overlooking Lake Czorsztyn and the Pieniny; a bike park in summer."
+   }
+  },
+  "nar-zieleniec": {
+   "icon": "⛷️",
+   "town": "Zieleniec",
+   "lat": 50.3383,
+   "lon": 16.4114,
+   "approx": true,
+   "pl": {
+    "name": "Zieleniec",
+    "desc": "Wysoko położona stacja w Górach Orlickich, ceniona za mikroklimat i dobre warunki śniegowe; laureat rankingów sezonu 2025/2026."
+   },
+   "en": {
+    "name": "Zieleniec",
+    "desc": "A high-lying resort in the Orlické Mountains known for its microclimate and good snow; a 2025/2026 rankings winner."
+   }
+  },
+  "nar-czarna-gora": {
+   "icon": "⛷️",
+   "town": "Sienna",
+   "lat": 50.251,
+   "lon": 16.802,
+   "approx": true,
+   "pl": {
+    "name": "Czarna Góra Resort",
+    "desc": "Ośrodek w Masywie Śnieżnika z gondolą i rozbudowaną siecią tras; laureat rankingów 2025/2026. Latem bike park."
+   },
+   "en": {
+    "name": "Czarna Góra Resort",
+    "desc": "A resort in the Śnieżnik massif with a gondola and an extensive network of runs; a 2025/2026 rankings winner. A bike park in summer."
+   },
+   "www": "https://www.czarnagora.pl"
+  },
+  "nar-szrenica": {
+   "icon": "⛷️",
+   "town": "Szklarska Poręba",
+   "lat": 50.805,
+   "lon": 15.525,
+   "approx": true,
+   "pl": {
+    "name": "Ski Arena Szrenica",
+    "desc": "Największy ośrodek w polskich Karkonoszach; tu jest jedna z najdłuższych tras w Polsce (ok. 3,1 km, 587 m różnicy wysokości)."
+   },
+   "en": {
+    "name": "Ski Arena Szrenica",
+    "desc": "The largest resort in the Polish Karkonosze, home to one of the longest runs in Poland (about 3.1 km, 587 m vertical)."
+   },
+   "www": "https://www.skiarena.pl"
+  },
+  "nar-kopa": {
+   "icon": "⛷️",
+   "town": "Karpacz",
+   "lat": 50.7663,
+   "lon": 15.735,
+   "approx": true,
+   "pl": {
+    "name": "Karpacz — Kopa",
+    "desc": "Trasy na zboczach Kopy pod Śnieżką, z kolejką krzesełkową; ośrodek połączony z centrum Karpacza."
+   },
+   "en": {
+    "name": "Karpacz — Kopa",
+    "desc": "Runs on the slopes of Kopa below Śnieżka with a chairlift; linked with the centre of Karpacz."
+   }
+  },
+  "nar-jakuszyce": {
+   "icon": "🎿",
+   "town": "Jakuszyce",
+   "lat": 50.8152,
+   "lon": 15.4282,
+   "approx": true,
+   "pl": {
+    "name": "Jakuszyce — trasy biegowe",
+    "desc": "Polskie centrum narciarstwa biegowego z ponad 100 km tras; co roku odbywa się tu Bieg Piastów."
+   },
+   "en": {
+    "name": "Jakuszyce cross-country trails",
+    "desc": "Poland’s cross-country skiing centre with more than 100 km of trails; the Bieg Piastów race takes place here every year."
+   }
+  },
+  "row-bielsko": {
+   "icon": "🚵",
+   "town": "Bielsko-Biała",
+   "lat": 49.7997,
+   "lon": 19.0372,
+   "approx": true,
+   "pl": {
+    "name": "Enduro Trails Bielsko-Biała",
+    "desc": "Kompleks tras flow i enduro na Koziej Górze i Szyndzielni, z trasą podjazdową — Bielsko nazywane jest stolicą polskiego enduro. Przy trasach wypożyczalnie i bike bar."
+   },
+   "en": {
+    "name": "Enduro Trails Bielsko-Biała",
+    "desc": "A complex of flow and enduro trails on Kozia Góra and Szyndzielnia with a climbing trail — Bielsko is called the capital of Polish enduro. Rentals and a bike bar by the trails."
+   }
+  },
+  "row-wilcze": {
+   "icon": "🚵",
+   "town": "Wilkowice",
+   "lat": 49.752,
+   "lon": 19.082,
+   "approx": true,
+   "pl": {
+    "name": "Wilcze Ścieżki — Magurka Wilkowicka",
+    "desc": "Naturalne, korzenno-kamieniste ścieżki enduro na Magurce, wytyczone tak, by wykorzystać ukształtowanie terenu. Dla średnio zaawansowanych i zaawansowanych."
+   },
+   "en": {
+    "name": "Wilcze Ścieżki — Magurka Wilkowicka",
+    "desc": "Natural rooty, rocky enduro trails on Magurka, laid out to make the most of the terrain. For intermediate and advanced riders."
+   }
+  },
+  "row-szczyrk": {
+   "icon": "🚵",
+   "town": "Szczyrk",
+   "lat": 49.713,
+   "lon": 19.028,
+   "approx": true,
+   "pl": {
+    "name": "Szczyrk Bike Park by TREK",
+    "desc": "Kompleks jednokierunkowych tras rowerowych powstały w 2019 roku, z wyciągiem i trasami poprowadzonymi z dala od szlaków pieszych."
+   },
+   "en": {
+    "name": "Szczyrk Bike Park by TREK",
+    "desc": "A complex of one-way bike trails created in 2019, with lift access and trails routed away from walking paths."
+   },
+   "www": "https://www.szczyrkowski.pl"
+  },
+  "row-kasina": {
+   "icon": "🚵",
+   "town": "Kasina Wielka",
+   "lat": 49.712,
+   "lon": 20.055,
+   "approx": true,
+   "pl": {
+    "name": "Kasina Bike Park",
+    "desc": "Bike park na stoku Śnieżnicy w Beskidzie Wyspowym z wyciągiem i trasami od flow po downhill."
+   },
+   "en": {
+    "name": "Kasina Bike Park",
+    "desc": "A bike park on the slopes of Śnieżnica in the Beskid Wyspowy with a lift and trails from flow to downhill."
+   }
+  },
+  "row-kluszkowce": {
+   "icon": "🚵",
+   "town": "Kluszkowce",
+   "lat": 49.43,
+   "lon": 20.319,
+   "approx": true,
+   "pl": {
+    "name": "Bike Park Kluszkowce",
+    "desc": "Trasy zjazdowe na górze Wdżar z wyciągiem i widokiem na Jezioro Czorsztyńskie."
+   },
+   "en": {
+    "name": "Kluszkowce Bike Park",
+    "desc": "Downhill trails on Mount Wdżar with a lift and views over Lake Czorsztyn."
+   }
+  },
+  "row-smrek": {
+   "icon": "🚵",
+   "town": "Świeradów-Zdrój",
+   "lat": 50.893,
+   "lon": 15.322,
+   "approx": true,
+   "pl": {
+    "name": "Single Track pod Smrekiem",
+    "desc": "Sieć singletracków w Górach Izerskich, po polskiej i czeskiej stronie granicy — jedna z pierwszych takich sieci w Polsce. Dla rodzin i rekreacji."
+   },
+   "en": {
+    "name": "Single Track under Smrek",
+    "desc": "A network of singletracks in the Jizera Mountains on both sides of the Polish-Czech border — one of the first such networks in Poland. For families and recreation."
+   }
+  },
+  "row-glacensis": {
+   "icon": "🚵",
+   "town": "Lądek-Zdrój",
+   "lat": 50.344,
+   "lon": 16.88,
+   "approx": true,
+   "pl": {
+    "name": "Singletrack Glacensis",
+    "desc": "Sieć singletracków w Ziemi Kłodzkiej (m.in. Lądek-Zdrój, Złoty Stok, Stronie Śląskie) o różnej trudności, dobrze oznakowana."
+   },
+   "en": {
+    "name": "Singletrack Glacensis",
+    "desc": "A network of singletracks in the Kłodzko Land (Lądek-Zdrój, Złoty Stok, Stronie Śląskie and more) of varied difficulty, well signposted."
+   }
+  },
+  "row-czarna-gora": {
+   "icon": "🚵",
+   "town": "Sienna",
+   "lat": 50.251,
+   "lon": 16.802,
+   "approx": true,
+   "pl": {
+    "name": "Czarna Góra Bike Park",
+    "desc": "Latem stok Czarnej Góry zamienia się w bike park z wyciągiem i trasami o różnej trudności."
+   },
+   "en": {
+    "name": "Czarna Góra Bike Park",
+    "desc": "In summer the slopes of Czarna Góra become a bike park with lift access and trails of varied difficulty."
+   },
+   "www": "https://www.czarnagora.pl"
+  }
+ }
 }

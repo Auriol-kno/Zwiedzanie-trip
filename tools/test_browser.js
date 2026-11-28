@@ -337,7 +337,7 @@ function check(ok, message) {
   await page.waitForSelector('#tabPanel .ex-theme');
   check(await page.evaluate(() => document.querySelectorAll('#tabPanel .ex-theme').length >= 10 && document.querySelectorAll('#tabPanel .ex-route.big').length >= 8
     && document.querySelectorAll('#tabPanel .ex-theme svg.ex-art').length === document.querySelectorAll('#tabPanel .ex-theme').length), 'Odkrywaj: motywy z ilustracjami i polecane szlaki');
-  check(await page.evaluate(() => !/[ąćęłńóśźż]|Szlak|zamki|Pokaż|Przewodnik/.test(document.querySelector('#tabPanel').innerText.replace(/Łysa Góra|Łęczyca|Kraków|Częstochowa|Toruń|Gdańsk|Wrocław|Poznań|Łódź|Białowieża/g, ''))), 'Odkrywaj: wersja EN bez polskich fragmentów interfejsu');
+  check(await page.evaluate(() => !/[ąćęłńóśźż]|Szlak|zamki|Pokaż|Przewodnik/.test(document.querySelector('#tabPanel').innerText.replace(/Łysa Góra|Łęczyca|Kraków|Częstochowa|Toruń|Gdańsk|Wrocław|Poznań|Łódź|Białowieża|Podgórze/g, ''))), 'Odkrywaj: wersja EN bez polskich fragmentów interfejsu');
   await page.click('#tabPanel [data-ex-theme="wojewodztwa"]');
   check(await page.evaluate(() => document.querySelectorAll('#tabPanel .ex-route').length === 16), 'Odkrywaj: plany zwiedzania dla wszystkich 16 województw');
   await page.click('#tabPanel [data-ex-route="plan-podlaskie"]');
